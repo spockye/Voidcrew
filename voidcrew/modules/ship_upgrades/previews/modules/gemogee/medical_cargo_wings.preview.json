@@ -1,0 +1,26 @@
+{
+ "hulls": {},
+ "modules": {
+  "gemogee/medical_cargo_wings.dmm": {
+   "connector": [
+    1,
+    1
+   ],
+   "height": 15,
+   "themes": {
+    "medical_runner": {
+     "connector": [
+      1,
+      1
+     ],
+     "height": 15,
+     "png": "gemogee_medical_cargo_wings_medical_runner.png",
+     "src_md5": "48e1729bccba925de24fc8bc78d1468f",
+     "width": 9
+    }
+   },
+   "width": 9
+  }
+ },
+ "tile_px": 32
+}

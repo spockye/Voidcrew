@@ -11,7 +11,10 @@
     "Slots": [
       "ship_bay",
       "south_bay",
-      "wing_modules"
+      "wing_modules",
+      "medical_ship_bay",
+      "medical_south_bay",
+      "medical_wings"
     ],
     "Themes": [
       {
@@ -31,7 +34,11 @@
         "Name": "Medical Runner",
         "Suffix": "gemogee_medical_runner",
         "Description": "A variation of the original Gemogee, created to save lives, instead of destroying them. Though yet, it feels eerily the same...",
-        "Slots": [],
+        "Slots": [
+          "medical_ship_bay",
+          "medical_south_bay",
+          "medical_wings"
+        ],
         "Default": false
       },
       {
@@ -194,6 +201,136 @@
           "standard"
         ],
         "Default": false
+      },
+      {
+        "ID": "medical_ship_bay_basic",
+        "Name": "Medical ship bay",
+        "Slot": "medical_ship_bay",
+        "File": "gemogee/medical_ship_bay_basic.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": true
+      },
+      {
+        "ID": "surgical_bay",
+        "Name": "Surgical bay",
+        "Slot": "medical_ship_bay",
+        "File": "gemogee/surgical_bay.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_salvage_bay",
+        "Name": "Medical salvage bay",
+        "Slot": "medical_ship_bay",
+        "File": "gemogee/medical_salvage_bay.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_research_bay",
+        "Name": "Medical research bay",
+        "Slot": "medical_ship_bay",
+        "File": "gemogee/medical_research_bay.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_south_bay_basic",
+        "Name": "Medical south bay",
+        "Slot": "medical_south_bay",
+        "File": "gemogee/medical_south_bay_basic.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": true
+      },
+      {
+        "ID": "medical_security_bay",
+        "Name": "Medical security bay",
+        "Slot": "medical_south_bay",
+        "File": "gemogee/medical_security_bay.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_mech_bay",
+        "Name": "Medical mech bay",
+        "Slot": "medical_south_bay",
+        "File": "gemogee/medical_mech_bay.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_chemistry_suite",
+        "Name": "Medical chemistry suite",
+        "Slot": "medical_south_bay",
+        "File": "gemogee/medical_chemistry_suite.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_xenobio_module",
+        "Name": "Medical xenobio module",
+        "Slot": "medical_south_bay",
+        "File": "gemogee/medical_xenobio_module.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_wings_basic",
+        "Name": "Medical research wings",
+        "Slot": "medical_wings",
+        "File": "gemogee/medical_research_wings.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": true
+      },
+      {
+        "ID": "medical_cargo_wings",
+        "Name": "Medical cargo wings",
+        "Slot": "medical_wings",
+        "File": "gemogee/medical_cargo_wings.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_weapons_bay",
+        "Name": "Medical weapons bay",
+        "Slot": "medical_wings",
+        "File": "gemogee/medical_weapons_bay.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "medical_lounge_wings",
+        "Name": "Medical lounge wings",
+        "Slot": "medical_wings",
+        "File": "gemogee/medical_lounge_wings.dmm",
+        "Themes": [
+          "medical_runner"
+        ],
+        "Default": false
       }
     ]
   },
@@ -207,9 +344,19 @@
     "module/leisure_wings": {},
     "module/mech_suite": {},
     "module/medical_bay": {},
+    "module/medical_cargo_wings": {},
+    "module/medical_chemistry_suite": {},
+    "module/medical_lounge_wings": {},
+    "module/medical_mech_bay": {},
+    "module/medical_research_bay": {},
+    "module/medical_salvage_bay": {},
+    "module/medical_security_bay": {},
+    "module/medical_weapons_bay": {},
+    "module/medical_xenobio_module": {},
     "module/salvager_bay": {},
     "module/science_bay": {},
     "module/science_wings": {},
+    "module/surgical_bay": {},
     "module/surgical_suite": {},
     "module/xenobiological_suite": {},
     "ship": {},

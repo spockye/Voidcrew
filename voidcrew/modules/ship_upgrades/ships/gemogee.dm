@@ -15,7 +15,7 @@
 	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
 	template_suffix = "gemogee_medical_runner"
 	is_default = FALSE
-	upgrade_slot_ids = list()
+	upgrade_slot_ids = list("medical_ship_bay", "medical_south_bay", "medical_wings")
 	desc = "A variation of the original Gemogee, created to save lives, instead of destroying them. Though yet, it feels eerily the same..."
 
 /datum/ship_theme/gemogee_industrial_cracker
@@ -175,3 +175,130 @@
 	map_file = "gemogee/science_wings.dmm"
 	is_default = FALSE
 	desc = "Need to keep your research moving for legal purpouses? We've got you covered!"
+
+/datum/ship_upgrade_module/gemogee_medical_ship_bay_basic
+	id = "medical_ship_bay_basic"
+	name = "Medical ship bay"
+	slot = "medical_ship_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_ship_bay_basic.dmm"
+	is_default = TRUE
+
+/datum/ship_upgrade_module/gemogee_surgical_bay
+	part_cost = list()
+	id = "surgical_bay"
+	name = "Surgical bay"
+	slot = "medical_ship_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/surgical_bay.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_salvage_bay
+	part_cost = list()
+	id = "medical_salvage_bay"
+	name = "Medical salvage bay"
+	slot = "medical_ship_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_salvage_bay.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_research_bay
+	part_cost = list()
+	id = "medical_research_bay"
+	name = "Medical research bay"
+	slot = "medical_ship_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_research_bay.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_south_bay_basic
+	id = "medical_south_bay_basic"
+	name = "Medical south bay"
+	slot = "medical_south_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_south_bay_basic.dmm"
+	is_default = TRUE
+
+/datum/ship_upgrade_module/gemogee_medical_security_bay
+	part_cost = list()
+	id = "medical_security_bay"
+	name = "Medical security bay"
+	slot = "medical_south_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_security_bay.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_mech_bay
+	part_cost = list()
+	id = "medical_mech_bay"
+	name = "Medical mech bay"
+	slot = "medical_south_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_mech_bay.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_chemistry_suite
+	part_cost = list()
+	id = "medical_chemistry_suite"
+	name = "Medical chemistry suite"
+	slot = "medical_south_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_chemistry_suite.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_xenobio_module
+	part_cost = list()
+	id = "medical_xenobio_module"
+	name = "Medical xenobio module"
+	slot = "medical_south_bay"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_xenobio_module.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_wings_basic
+	id = "medical_wings_basic"
+	name = "Medical research wings"
+	slot = "medical_wings"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_research_wings.dmm"
+	is_default = TRUE
+
+/datum/ship_upgrade_module/gemogee_medical_cargo_wings
+	part_cost = list()
+	id = "medical_cargo_wings"
+	name = "Medical cargo wings"
+	slot = "medical_wings"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_cargo_wings.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_weapons_bay
+	part_cost = list()
+	id = "medical_weapons_bay"
+	name = "Medical weapons bay"
+	slot = "medical_wings"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_weapons_bay.dmm"
+	is_default = FALSE
+
+/datum/ship_upgrade_module/gemogee_medical_lounge_wings
+	part_cost = list()
+	id = "medical_lounge_wings"
+	name = "Medical lounge wings"
+	slot = "medical_wings"
+	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
+	for_theme = list("medical_runner")
+	map_file = "gemogee/medical_lounge_wings.dmm"
+	is_default = FALSE

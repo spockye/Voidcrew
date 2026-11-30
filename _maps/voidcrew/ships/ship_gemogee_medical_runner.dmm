@@ -202,7 +202,6 @@
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/template_noop)
 "eCC" = (
-/obj/effect/turf_decal/trimline/neutral,
 /obj/machinery/light/floor,
 /turf/open/floor/iron/textured_large,
 /area/template_noop)
@@ -265,12 +264,6 @@
 	},
 /turf/open/floor/iron/smooth,
 /area/template_noop)
-"flu" = (
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/iron/herringbone,
-/area/template_noop)
 "fuJ" = (
 /obj/effect/turf_decal/trimline/red/line,
 /obj/effect/turf_decal/siding/thinplating,
@@ -295,8 +288,14 @@
 /turf/open/floor/iron/smooth,
 /area/template_noop)
 "gcK" = (
-/obj/structure/rack,
 /turf/open/floor/catwalk_floor/iron,
+/area/template_noop)
+"gnT" = (
+/obj/modular_map_root/ship_upgrade{
+	footprint = ".##....../.##.####./.########/#########/........./........./........./........./........./........./........./#########/.########/.##.####./.##......";
+	key = "medical_wings"
+	},
+/turf/closed/wall/mineral/titanium/nodiagonal,
 /area/template_noop)
 "goV" = (
 /obj/structure/cable,
@@ -333,10 +332,6 @@
 	dir = 1
 	},
 /turf/open/floor/iron,
-/area/template_noop)
-"gYx" = (
-/obj/effect/turf_decal/trimline/blue/warning,
-/turf/open/floor/iron/herringbone,
 /area/template_noop)
 "hdZ" = (
 /obj/effect/turf_decal/siding/dark/corner,
@@ -388,10 +383,11 @@
 /turf/open/floor/iron/smooth_large,
 /area/template_noop)
 "hDx" = (
-/obj/effect/turf_decal/trimline/blue/warning{
-	dir = 1
+/obj/modular_map_root/ship_upgrade{
+	footprint = ".#.##./##.###/....../.###../....../##.###/.#.##.";
+	key = "medical_ship_bay"
 	},
-/turf/open/floor/iron/herringbone,
+/turf/closed/wall/mineral/titanium,
 /area/template_noop)
 "hVK" = (
 /obj/effect/turf_decal/trimline/blue/line{
@@ -511,6 +507,7 @@
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 8
 	},
+/obj/machinery/door/airlock/grunge,
 /turf/open/floor/iron/large,
 /area/template_noop)
 "kKc" = (
@@ -522,6 +519,7 @@
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 8
 	},
+/obj/machinery/door/airlock/grunge,
 /turf/open/floor/iron/large,
 /area/template_noop)
 "kOC" = (
@@ -558,6 +556,12 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/siding/white,
+/turf/open/floor/iron,
+/area/template_noop)
+"mBw" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/door/airlock/grunge,
 /turf/open/floor/iron,
 /area/template_noop)
 "mIc" = (
@@ -678,6 +682,10 @@
 /obj/structure/cable,
 /turf/open/floor/iron/textured,
 /area/template_noop)
+"oVP" = (
+/obj/machinery/door/airlock/grunge,
+/turf/open/floor/iron,
+/area/template_noop)
 "oXb" = (
 /obj/machinery/door/airlock/maintenance/external,
 /obj/structure/cable,
@@ -690,6 +698,9 @@
 /obj/item/bedsheet/brown,
 /obj/structure/curtain/bounty,
 /turf/open/floor/wood,
+/area/template_noop)
+"pba" = (
+/turf/open/floor/plating,
 /area/template_noop)
 "plH" = (
 /obj/effect/spawner/structure/window/reinforced/shuttle,
@@ -720,12 +731,6 @@
 /area/template_noop)
 "qEe" = (
 /turf/open/floor/engine/hull,
-/area/template_noop)
-"qYO" = (
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/open/floor/iron/herringbone,
 /area/template_noop)
 "raG" = (
 /obj/structure/chair/stool/directional/west{
@@ -866,6 +871,13 @@
 /area/template_noop)
 "tSy" = (
 /turf/closed/wall/mineral/titanium,
+/area/template_noop)
+"uhN" = (
+/obj/modular_map_root/ship_upgrade{
+	footprint = "####./#####/####./###../.#...";
+	key = "medical_south_bay"
+	},
+/turf/closed/wall/mineral/titanium/nodiagonal,
 /area/template_noop)
 "uQW" = (
 /obj/structure/closet/wall/engineering/directional/east,
@@ -1163,12 +1175,12 @@ vmg
 vmg
 vmg
 tSy
-gYx
+kOC
 ilA
 qsB
 koL
+kOC
 hDx
-tSy
 vmg
 vmg
 vmg
@@ -1184,18 +1196,18 @@ amy
 xBx
 vmg
 kOC
-gYx
+kOC
 aUa
 gcK
 ydB
-hDx
-qYO
+kOC
+kOC
 vmg
 dxv
 dxv
 dxv
 dxv
-vmg
+uhN
 "}
 (8,1,1) = {"
 vmg
@@ -1203,7 +1215,7 @@ kCM
 lCy
 mIc
 wvW
-dxv
+oVP
 tsr
 lue
 rTU
@@ -1211,12 +1223,12 @@ eCC
 cCo
 lue
 vcT
-ahj
+mBw
 dxv
 dxv
 dxv
 dxv
-plH
+pba
 "}
 (9,1,1) = {"
 vmg
@@ -1225,13 +1237,13 @@ eDV
 hlY
 vXF
 vmg
-flu
-gYx
+kOC
+kOC
 riu
 gcK
 ydB
-hDx
-flu
+kOC
+kOC
 vmg
 dxv
 dxv
@@ -1247,11 +1259,11 @@ raG
 oXC
 vmg
 kOC
-gYx
+kOC
 rRY
 gsB
 aId
-hDx
+kOC
 kOC
 vmg
 dxv
@@ -1268,11 +1280,11 @@ cql
 vmg
 vmg
 vmg
-gYx
+kOC
 oaR
 dxv
 aDU
-hDx
+kOC
 vmg
 vmg
 vmg
@@ -1298,7 +1310,7 @@ vmg
 dxv
 vmg
 vmg
-vmg
+gnT
 qEe
 qEe
 "}
