@@ -203,8 +203,8 @@
 /turf/open/floor/engine,
 /area/template_noop)
 "rNo" = (
-/obj/machinery/rnd/server,
 /obj/machinery/door/window/brigdoor/left/directional/east,
+/obj/machinery/rnd/server/ship,
 /turf/open/floor/engine,
 /area/template_noop)
 "svq" = (

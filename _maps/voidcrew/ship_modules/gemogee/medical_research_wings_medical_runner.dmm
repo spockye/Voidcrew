@@ -220,8 +220,8 @@
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/template_noop)
 "oSh" = (
-/obj/machinery/rnd/server,
 /obj/machinery/door/window/brigdoor/left/directional/east,
+/obj/machinery/rnd/server/ship,
 /turf/open/floor/engine,
 /area/template_noop)
 "piP" = (
