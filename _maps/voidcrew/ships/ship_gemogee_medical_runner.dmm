@@ -5,11 +5,11 @@
 	},
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "ahj" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "amy" = (
@@ -36,10 +36,10 @@
 /area/template_noop)
 "aqU" = (
 /obj/machinery/portable_atmospherics/canister/air,
-/obj/machinery/atmospherics/components/unary/portables_connector/visible/layer4{
+/obj/effect/turf_decal/siding/thinplating_new{
 	dir = 8
 	},
-/obj/effect/turf_decal/siding/thinplating_new{
+/obj/machinery/atmospherics/components/unary/portables_connector/visible/layer4{
 	dir = 8
 	},
 /turf/open/floor/iron/smooth_large,
@@ -56,6 +56,7 @@
 /obj/effect/turf_decal/siding/thinplating_new{
 	dir = 8
 	},
+/obj/machinery/light/small/directional/east,
 /turf/open/floor/iron/smooth_large,
 /area/template_noop)
 "aDU" = (
@@ -63,32 +64,41 @@
 /obj/effect/turf_decal/arrows/white{
 	dir = 8
 	},
+/obj/effect/turf_decal/siding/thinplating,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/siding/thinplating,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "aId" = (
 /obj/effect/turf_decal/trimline/red/line,
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white/corner{
 	dir = 1
 	},
 /obj/effect/turf_decal/siding/thinplating,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "aUa" = (
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 1
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white,
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 1
 	},
 /obj/effect/turf_decal/trimline/blue/line,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/template_noop)
+"bfg" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "bge" = (
@@ -112,15 +122,19 @@
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 4
+	},
 /turf/open/floor/iron/smooth,
 /area/template_noop)
 "bIu" = (
-/obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/brown/hidden/layer4,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /turf/open/floor/iron/textured,
 /area/template_noop)
 "bMJ" = (
 /obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/textured,
 /area/template_noop)
 "cql" = (
@@ -130,6 +144,7 @@
 	pixel_y = 15
 	},
 /obj/machinery/light/warm,
+/obj/item/radio/intercom/directional/north,
 /turf/open/floor/wood,
 /area/template_noop)
 "cCo" = (
@@ -137,8 +152,6 @@
 /obj/effect/turf_decal/trimline/red/corner{
 	dir = 8
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white{
 	dir = 1
 	},
@@ -149,6 +162,9 @@
 /obj/effect/turf_decal/trimline/blue/line{
 	dir = 1
 	},
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "cQY" = (
@@ -156,7 +172,20 @@
 	dir = 4
 	},
 /obj/structure/closet/wall/security/directional/west,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/item/radio/intercom/directional/west,
+/obj/machinery/light/directional/west,
 /turf/open/floor/iron/small,
+/area/template_noop)
+"cUI" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/template_noop)
+"dta" = (
+/obj/machinery/light/directional/north,
+/turf/open/floor/iron/herringbone,
 /area/template_noop)
 "dvG" = (
 /obj/structure/lattice,
@@ -166,11 +195,11 @@
 /turf/open/floor/iron,
 /area/template_noop)
 "dyk" = (
-/obj/structure/cable,
 /obj/machinery/power/shuttle_engine/ship/electric{
 	dir = 4
 	},
 /obj/structure/window/reinforced/spawner/directional/east,
+/obj/structure/cable,
 /turf/open/floor/plating,
 /area/template_noop)
 "ebm" = (
@@ -181,6 +210,12 @@
 	dir = 8
 	},
 /turf/open/floor/iron/small,
+/area/template_noop)
+"ebq" = (
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
 /area/template_noop)
 "eiC" = (
 /obj/structure/table,
@@ -202,6 +237,7 @@
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/template_noop)
 "eCC" = (
+/obj/machinery/light/floor,
 /obj/machinery/light/floor,
 /turf/open/floor/iron/textured_large,
 /area/template_noop)
@@ -228,6 +264,9 @@
 	dir = 1
 	},
 /obj/structure/closet/secure_closet/captains,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
 /turf/open/floor/iron/small,
 /area/template_noop)
 "eVk" = (
@@ -245,6 +284,7 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/components/binary/pump/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/textured,
 /area/template_noop)
 "feh" = (
@@ -255,13 +295,13 @@
 	dir = 8
 	},
 /obj/structure/reagent_dispensers/fueltank,
-/obj/structure/cable,
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 8
 	},
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth,
 /area/template_noop)
 "fuJ" = (
@@ -285,6 +325,7 @@
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
+/obj/item/radio/intercom/directional/south,
 /turf/open/floor/iron/smooth,
 /area/template_noop)
 "gcK" = (
@@ -298,13 +339,25 @@
 /turf/closed/wall/mineral/titanium/nodiagonal,
 /area/template_noop)
 "goV" = (
-/obj/structure/cable,
 /obj/machinery/power/shuttle_engine/ship/electric{
 	dir = 4
 	},
 /obj/structure/lattice,
 /obj/structure/window/reinforced/spawner/directional/east,
+/obj/structure/cable,
 /turf/open/floor/plating,
+/area/template_noop)
+"gpw" = (
+/obj/machinery/portable_atmospherics/canister/air,
+/obj/effect/turf_decal/siding/thinplating_new{
+	dir = 8
+	},
+/obj/machinery/atmospherics/components/unary/portables_connector/visible/layer4{
+	dir = 8
+	},
+/obj/machinery/airalarm/directional/east,
+/obj/item/radio/intercom/directional/north,
+/turf/open/floor/iron/smooth_large,
 /area/template_noop)
 "gsB" = (
 /obj/effect/turf_decal/siding/white{
@@ -325,12 +378,12 @@
 /obj/effect/turf_decal/arrows/white{
 	dir = 8
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 1
 	},
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "hdZ" = (
@@ -343,6 +396,9 @@
 	name = "captain's jacket";
 	desc = "A navy-blue armored jacket with blue shoulder designations and '/Captain/' stitched into one of the chest pockets."
 	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "hgx" = (
@@ -350,6 +406,12 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
+/area/template_noop)
+"hjg" = (
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
+	},
+/turf/open/floor/mineral/titanium/blue,
 /area/template_noop)
 "hlY" = (
 /obj/effect/turf_decal/siding/wood{
@@ -367,6 +429,8 @@
 	},
 /obj/structure/closet/wardrobe,
 /obj/effect/turf_decal/siding/white/corner,
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/west,
 /turf/open/floor/iron,
 /area/template_noop)
 "hzN" = (
@@ -380,6 +444,7 @@
 /obj/effect/turf_decal/siding/thinplating_new{
 	dir = 8
 	},
+/obj/machinery/airalarm/directional/east,
 /turf/open/floor/iron/smooth_large,
 /area/template_noop)
 "hDx" = (
@@ -396,18 +461,21 @@
 /obj/effect/turf_decal/siding/dark,
 /obj/structure/rack,
 /obj/machinery/vending/wallmed/directional/south,
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/south,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "ilA" = (
 /obj/effect/turf_decal/trimline/red/line{
 	dir = 1
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white/corner,
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 1
 	},
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "isJ" = (
@@ -439,6 +507,10 @@
 	},
 /turf/open/floor/iron/small,
 /area/template_noop)
+"iTn" = (
+/obj/machinery/light/small/directional/north,
+/turf/open/floor/iron,
+/area/template_noop)
 "iYs" = (
 /obj/effect/turf_decal/siding/dark/corner{
 	dir = 1
@@ -450,31 +522,32 @@
 /obj/machinery/computer/mission_board{
 	dir = 1
 	},
+/obj/machinery/airalarm/directional/south,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "jry" = (
-/obj/machinery/door/airlock/maintenance/external,
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/textured,
+/obj/item/radio/intercom/directional/south,
+/obj/machinery/light/directional/south,
+/turf/open/floor/iron/herringbone,
 /area/template_noop)
 "jJj" = (
 /obj/structure/window/reinforced/spawner/directional/west,
-/obj/structure/cable,
-/obj/machinery/power/shuttle_engine/heater{
-	dir = 8
-	},
 /obj/machinery/door/poddoor/preopen,
+/obj/structure/cable,
+/obj/machinery/power/smes/engineering{
+	dir = 4
+	},
 /turf/open/floor/plating,
 /area/template_noop)
 "koL" = (
 /obj/effect/turf_decal/trimline/red/line,
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white/corner{
 	dir = 4
 	},
 /obj/effect/turf_decal/siding/thinplating,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "kuT" = (
@@ -508,11 +581,16 @@
 	dir = 8
 	},
 /obj/machinery/door/airlock/grunge,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/large,
 /area/template_noop)
-"kKc" = (
+"kHD" = (
+/obj/machinery/power/apc/auto_name/directional/south,
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"kKc" = (
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 4
 	},
@@ -520,6 +598,9 @@
 	dir = 8
 	},
 /obj/machinery/door/airlock/grunge,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/large,
 /area/template_noop)
 "kOC" = (
@@ -534,6 +615,20 @@
 	},
 /turf/open/floor/iron/small,
 /area/template_noop)
+"kRn" = (
+/obj/machinery/airalarm/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
+/obj/item/radio/intercom/directional/south,
+/turf/open/floor/iron,
+/area/template_noop)
+"lnT" = (
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
+	},
+/turf/open/floor/iron,
+/area/template_noop)
 "lue" = (
 /obj/effect/turf_decal/trimline/red/line{
 	dir = 8
@@ -541,14 +636,15 @@
 /obj/effect/turf_decal/trimline/red/line{
 	dir = 4
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 8
 	},
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 4
 	},
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "lCy" = (
@@ -556,12 +652,20 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/siding/white,
+/obj/structure/cable,
+/turf/open/floor/iron,
+/area/template_noop)
+"mxX" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
 /turf/open/floor/iron,
 /area/template_noop)
 "mBw" = (
+/obj/machinery/door/airlock/grunge,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/door/airlock/grunge,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "mIc" = (
@@ -570,6 +674,7 @@
 	pixel_y = -2;
 	pixel_x = -18
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/large,
 /area/template_noop)
 "mLf" = (
@@ -590,12 +695,21 @@
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth,
+/area/template_noop)
+"noj" = (
+/obj/structure/cable,
+/obj/machinery/light/small/directional/north,
+/turf/open/floor/iron,
 /area/template_noop)
 "npe" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 6
 	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "npL" = (
@@ -615,6 +729,7 @@
 "nJa" = (
 /obj/effect/decal/cleanable/glass/plastitanium/screws,
 /obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/textured,
 /area/template_noop)
 "oaR" = (
@@ -627,6 +742,8 @@
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 1
 	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "ojK" = (
@@ -649,6 +766,11 @@
 /obj/structure/fans/tiny,
 /obj/structure/fans/tiny,
 /turf/open/floor/pod/dark,
+/area/template_noop)
+"ojX" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+/turf/open/floor/iron,
 /area/template_noop)
 "omG" = (
 /turf/open/space/basic,
@@ -680,10 +802,16 @@
 "oFl" = (
 /obj/structure/chair/office/light,
 /obj/structure/cable,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
 /turf/open/floor/iron/textured,
 /area/template_noop)
 "oVP" = (
 /obj/machinery/door/airlock/grunge,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "oXb" = (
@@ -721,12 +849,17 @@
 	},
 /turf/open/floor/mineral/titanium/blue,
 /area/template_noop)
+"qmM" = (
+/obj/machinery/light/directional/south,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
 "qsB" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white{
 	dir = 4
 	},
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/textured_half,
 /area/template_noop)
 "qEe" = (
@@ -746,9 +879,11 @@
 /obj/structure/toilet{
 	dir = 8
 	},
-/obj/machinery/light/directional/south,
 /obj/effect/turf_decal/siding/thinplating/end{
 	dir = 4
+	},
+/obj/machinery/light/small/directional/south{
+	pixel_x = -7
 	},
 /turf/open/floor/iron/freezer,
 /area/template_noop)
@@ -761,6 +896,8 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/trimline/blue/line,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "rqB" = (
@@ -777,6 +914,7 @@
 	pixel_y = 30;
 	density = 0
 	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /turf/open/floor/iron,
 /area/template_noop)
 "rBB" = (
@@ -787,7 +925,15 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/siding/dark,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/small,
+/area/template_noop)
+"rQi" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/turf/open/floor/iron,
 /area/template_noop)
 "rRY" = (
 /obj/effect/turf_decal/trimline/red/line{
@@ -799,6 +945,8 @@
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 1
 	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "rTU" = (
@@ -808,8 +956,6 @@
 /obj/effect/turf_decal/trimline/red/corner{
 	dir = 1
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white,
 /obj/effect/turf_decal/siding/thinplating/corner{
 	dir = 1
@@ -818,16 +964,19 @@
 	dir = 4
 	},
 /obj/effect/turf_decal/trimline/blue/line,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "soI" = (
 /obj/structure/window/reinforced/spawner/directional/west,
-/obj/structure/cable,
-/obj/machinery/power/shuttle_engine/heater{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/door/poddoor/preopen,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/power/smes/engineering{
+	dir = 4
+	},
 /turf/open/floor/plating,
 /area/template_noop)
 "sFU" = (
@@ -837,18 +986,24 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 8
 	},
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/light/small/directional/south,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth,
 /area/template_noop)
 "tdV" = (
 /obj/structure/bed/dogbed/renault,
 /mob/living/basic/mouse,
+/obj/structure/cable,
 /turf/open/floor/mineral/titanium/blue,
 /area/template_noop)
 "tsr" = (
@@ -864,9 +1019,10 @@
 /obj/effect/turf_decal/trimline/red/line{
 	dir = 4
 	},
+/obj/structure/fake_stairs/directional/north,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/fake_stairs/directional/north,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "tSy" = (
@@ -892,7 +1048,13 @@
 	},
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/textured,
+/area/template_noop)
+"uRX" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron,
 /area/template_noop)
 "vcT" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
@@ -907,13 +1069,20 @@
 /obj/effect/turf_decal/trimline/red/line{
 	dir = 4
 	},
+/obj/structure/fake_stairs/directional/south,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/fake_stairs/directional/south,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "vmg" = (
 /turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"vrR" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron,
 /area/template_noop)
 "vum" = (
 /obj/effect/turf_decal/siding/dark/corner{
@@ -925,12 +1094,12 @@
 /turf/open/floor/iron/small,
 /area/template_noop)
 "vvL" = (
-/obj/structure/cable,
 /obj/machinery/power/shuttle_engine/ship/electric{
 	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/window/reinforced/spawner/directional/east,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/plating,
 /area/template_noop)
 "vJI" = (
@@ -941,10 +1110,14 @@
 /obj/effect/turf_decal/siding/thinplating_new{
 	dir = 8
 	},
+/obj/machinery/power/apc/auto_name/directional/east,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/template_noop)
 "vTz" = (
 /obj/effect/turf_decal/siding/dark/corner,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "vXF" = (
@@ -959,12 +1132,18 @@
 /obj/effect/turf_decal/siding/white/corner{
 	dir = 1
 	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
+	},
 /turf/open/floor/iron,
 /area/template_noop)
 "wvW" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 1
 	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "wQW" = (
@@ -976,6 +1155,9 @@
 /obj/effect/turf_decal/siding/dark{
 	dir = 5
 	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/small,
 /area/template_noop)
 "xnC" = (
@@ -1006,20 +1188,12 @@
 /turf/open/floor/iron/small,
 /area/template_noop)
 "xvs" = (
-/obj/effect/turf_decal/siding/thinplating/dark{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/thinplating/dark{
-	dir = 4
-	},
 /obj/structure/cable,
-/obj/effect/turf_decal/trimline/neutral/filled/warning{
-	dir = 8
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
 	},
-/obj/effect/turf_decal/trimline/neutral/filled/warning{
-	dir = 4
-	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron,
 /area/template_noop)
 "xBx" = (
 /obj/structure/table/wood,
@@ -1029,6 +1203,10 @@
 /obj/effect/turf_decal/siding/white/corner{
 	dir = 4
 	},
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/obj/machinery/airalarm/directional/south,
 /turf/open/floor/iron,
 /area/template_noop)
 "xTG" = (
@@ -1036,9 +1214,10 @@
 /obj/effect/turf_decal/arrows/white{
 	dir = 8
 	},
+/obj/effect/turf_decal/siding/thinplating,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/siding/thinplating,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/template_noop)
 "xZz" = (
@@ -1046,12 +1225,11 @@
 	dir = 4
 	},
 /obj/structure/railing,
+/obj/machinery/light/small/directional/west,
 /turf/open/floor/catwalk_floor/iron_smooth,
 /area/template_noop)
 "ydB" = (
 /obj/effect/turf_decal/trimline/red/warning,
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/white{
 	dir = 1
 	},
@@ -1059,6 +1237,13 @@
 /obj/effect/turf_decal/trimline/blue/line{
 	dir = 1
 	},
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/template_noop)
+"ygb" = (
+/obj/machinery/light/directional/south,
 /turf/open/floor/iron,
 /area/template_noop)
 
@@ -1110,7 +1295,7 @@ vmg
 vmg
 vmg
 mVK
-xvs
+mVK
 sFU
 vmg
 ojK
@@ -1137,7 +1322,7 @@ oXb
 gXP
 hgx
 xTG
-jry
+oXb
 uQW
 nJa
 bMJ
@@ -1151,12 +1336,12 @@ omG
 vmg
 ref
 vmg
-aqU
+gpw
 aqU
 vmg
 vmg
 rqB
-ahj
+hgx
 fuJ
 vmg
 vmg
@@ -1195,13 +1380,13 @@ hsS
 amy
 xBx
 vmg
-kOC
+dta
 kOC
 aUa
 gcK
 ydB
 kOC
-kOC
+qmM
 vmg
 dxv
 dxv
@@ -1224,7 +1409,7 @@ cCo
 lue
 vcT
 mBw
-dxv
+xvs
 dxv
 dxv
 dxv
@@ -1245,10 +1430,10 @@ ydB
 kOC
 kOC
 vmg
+ebq
 dxv
 dxv
-dxv
-dxv
+ygb
 vmg
 "}
 (10,1,1) = {"
@@ -1258,17 +1443,17 @@ oXC
 raG
 oXC
 vmg
-kOC
+dta
 kOC
 rRY
 gsB
 aId
 kOC
-kOC
+jry
 vmg
-dxv
-dxv
-dxv
+ahj
+ahj
+kRn
 vmg
 tSy
 "}
@@ -1282,9 +1467,9 @@ vmg
 vmg
 kOC
 oaR
-dxv
+mxX
 aDU
-kOC
+kHD
 vmg
 vmg
 vmg
@@ -1320,7 +1505,7 @@ qEe
 vmg
 dxv
 dxv
-dxv
+rQi
 vmg
 eLl
 vTz
@@ -1328,7 +1513,7 @@ cQY
 agz
 hVK
 vmg
-dxv
+rQi
 dxv
 dxv
 vmg
@@ -1340,17 +1525,17 @@ omG
 qEe
 vmg
 dxv
-dxv
-dxv
-dxv
+ojX
+vrR
+bfg
 hdZ
 npe
 tdV
 xfb
 rBB
-dxv
-dxv
-dxv
+cUI
+uRX
+lnT
 dxv
 vmg
 qEe
@@ -1361,16 +1546,16 @@ omG
 omG
 tSy
 vmg
-dxv
+noj
 dxv
 plH
 xnC
-esT
+hjg
 npL
 esT
 eVk
 vmg
-dxv
+iTn
 dxv
 vmg
 tSy

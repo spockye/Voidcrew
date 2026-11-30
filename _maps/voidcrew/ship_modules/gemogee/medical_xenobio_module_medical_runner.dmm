@@ -68,6 +68,9 @@
 /obj/machinery/firealarm/directional/south,
 /turf/open/floor/iron/small,
 /area/template_noop)
+"loC" = (
+/turf/closed/wall/mineral/titanium,
+/area/template_noop)
 "mkw" = (
 /obj/machinery/computer/camera_advanced/xenobio,
 /obj/effect/turf_decal/siding/thinplating_new/dark{
@@ -204,6 +207,6 @@ rGx
 sFS
 aSg
 sFS
-sFS
+loC
 rGx
 "}
