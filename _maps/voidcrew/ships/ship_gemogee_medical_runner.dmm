@@ -755,9 +755,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/large,
 /area/shuttle/voidcrew/gemogee/bridge)
-"kOC" = (
-/turf/open/floor/iron/herringbone,
-/area/template_noop)
 "kPv" = (
 /obj/effect/turf_decal/siding/dark/corner{
 	dir = 1
@@ -1594,7 +1591,7 @@ aKh
 ilA
 qsB
 koL
-kOC
+lsQ
 hDx
 ftS
 ftS
