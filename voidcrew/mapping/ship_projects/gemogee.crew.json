@@ -342,7 +342,7 @@
             "suit_store": "/obj/item/gun/ballistic/automatic/pistol/m1911",
             "uniform": "/obj/item/clothing/under/syndicate/combat"
           },
-          "Backpack": null,
+          "Backpack": {},
           "Belt": null,
           "Extra": null
         }

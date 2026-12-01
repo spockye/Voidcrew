@@ -19,6 +19,7 @@
 	r_pocket = /obj/item/ammo_box/magazine/m45
 	l_hand = /obj/item/modular_computer/pda/security
 	accessory = /obj/item/clothing/accessory/armband
+	backpack_contents = list()
 
 /datum/outfit/job/workshop_gemogee_job_14/pre_equip(mob/living/carbon/human/H, visuals_only = FALSE)
 	. = ..()
@@ -38,6 +39,7 @@
 	r_pocket = /obj/item/ammo_box/magazine/m45
 	l_hand = /obj/item/modular_computer/pda/security
 	accessory = /obj/item/clothing/accessory/armband
+	backpack_contents = list()
 
 /datum/outfit/job/workshop_gemogee_job_1
 	parent_type = /datum/outfit/job/captain
