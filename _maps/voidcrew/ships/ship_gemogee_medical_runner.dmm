@@ -148,6 +148,10 @@
 /obj/item/stack/sheet/mineral/uranium/five{
 	pixel_x = 9
 	},
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "bIu" = (
@@ -426,6 +430,9 @@
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
+/obj/machinery/power/terminal{
+	dir = 8
+	},
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "ftS" = (
@@ -453,6 +460,10 @@
 	dir = 4
 	},
 /obj/item/radio/intercom/directional/south,
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "gcK" = (
