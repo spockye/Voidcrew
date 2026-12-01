@@ -1,7 +1,7 @@
 {
  "hulls": {},
  "modules": {
-  "gemogee/medical_ship_bay_basic.dmm": {
+  "gemogee/medical_hunter_bay.dmm": {
    "connector": [
     1,
     1
@@ -14,7 +14,7 @@
       1
      ],
      "height": 7,
-     "png": "gemogee_medical_ship_bay_basic_medical_runner.png",
+     "png": "gemogee_medical_hunter_bay_medical_runner.png",
      "src_md5": "df07861949c3e3017452a784327d726e",
      "width": 6
     }

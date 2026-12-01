@@ -204,9 +204,9 @@
       },
       {
         "ID": "medical_ship_bay_basic",
-        "Name": "Medical ship bay",
+        "Name": "Medical hunter bay",
         "Slot": "medical_ship_bay",
-        "File": "gemogee/medical_ship_bay_basic.dmm",
+        "File": "gemogee/medical_hunter_bay.dmm",
         "Themes": [
           "medical_runner"
         ],

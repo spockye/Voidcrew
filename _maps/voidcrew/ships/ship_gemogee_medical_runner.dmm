@@ -85,6 +85,10 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/shuttle/voidcrew/gemogee/main_bay)
+"aKh" = (
+/obj/machinery/camera/autoname/directional/north,
+/turf/open/floor/iron/herringbone,
+/area/shuttle/voidcrew/gemogee/main_bay)
 "aUa" = (
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 1
@@ -128,6 +132,13 @@
 	},
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 4
+	},
+/obj/machinery/firealarm/directional/north,
+/obj/structure/extinguisher_cabinet/directional/north{
+	pixel_x = -10
+	},
+/obj/item/stack/sheet/mineral/uranium/five{
+	pixel_x = 9
 	},
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
@@ -181,7 +192,6 @@
 /obj/effect/turf_decal/siding/dark{
 	dir = 4
 	},
-/obj/structure/closet/wall/security/directional/west,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/item/radio/intercom/directional/west,
@@ -193,6 +203,61 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/shuttle/voidcrew/gemogee/bridge)
+"deO" = (
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 4
+	},
+/obj/machinery/firealarm/directional/north,
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable,
+/obj/machinery/camera/autoname/directional/north,
+/obj/structure/closet/crate/internals,
+/obj/item/clothing/suit/space/nasavoid{
+	pixel_x = -6;
+	pixel_y = 2
+	},
+/obj/item/clothing/suit/space/nasavoid{
+	pixel_y = -4
+	},
+/obj/item/clothing/head/helmet/space/nasavoid{
+	pixel_x = 8;
+	pixel_y = 6
+	},
+/obj/item/clothing/head/helmet/space/nasavoid{
+	pixel_x = 8;
+	pixel_y = -1
+	},
+/obj/item/tank/internals/oxygen{
+	pixel_x = 12;
+	pixel_y = -8
+	},
+/obj/item/tank/internals/oxygen{
+	pixel_x = 5;
+	pixel_y = -11
+	},
+/obj/item/tank/jetpack/oxygen{
+	pixel_x = -9;
+	pixel_y = -12
+	},
+/obj/item/clothing/mask/breath{
+	pixel_y = -5
+	},
+/obj/item/clothing/mask/breath{
+	pixel_y = -10
+	},
+/turf/open/floor/iron/smooth,
+/area/shuttle/voidcrew/gemogee/engine_bays)
 "dta" = (
 /obj/machinery/light/directional/north,
 /turf/open/floor/iron/herringbone,
@@ -228,6 +293,7 @@
 /obj/machinery/power/apc/auto_name/directional/north,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/iron,
 /area/shuttle/voidcrew/gemogee/south_module)
 "eiC" = (
@@ -276,12 +342,38 @@
 /area/shuttle/voidcrew/gemogee/main_bay)
 "eLl" = (
 /obj/effect/turf_decal/trimline/blue/line,
-/obj/effect/turf_decal/siding/dark{
-	dir = 1
-	},
 /obj/structure/closet/secure_closet/captains,
+/obj/item/clothing/neck/cloak/cap,
+/obj/item/clothing/suit/armor/vest/warden{
+	name = "captain's jacket";
+	desc = "A navy-blue armored jacket with blue shoulder designations and '/Captain/' stitched into one of the chest pockets."
+	},
+/obj/item/clothing/mask/gas/atmos/captain{
+	pixel_x = -6;
+	pixel_y = 8
+	},
+/obj/item/clothing/shoes/jackboots{
+	pixel_y = -7;
+	pixel_x = 7
+	},
+/obj/item/clothing/under/syndicate/skirt{
+	pixel_x = -8;
+	pixel_y = -7
+	},
+/obj/item/clothing/under/syndicate/combat{
+	pixel_x = -5;
+	pixel_y = -11
+	},
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 4
+	},
+/obj/machinery/firealarm/directional/north,
+/obj/machinery/camera/autoname/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 1
 	},
 /turf/open/floor/iron/small,
 /area/shuttle/voidcrew/gemogee/bridge)
@@ -294,6 +386,7 @@
 	},
 /obj/effect/turf_decal/siding/dark,
 /obj/machinery/mission_pad,
+/obj/structure/closet/wall/syndicate/directional/south,
 /turf/open/floor/iron/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "fdz" = (
@@ -311,13 +404,13 @@
 	dir = 8
 	},
 /obj/structure/reagent_dispensers/fueltank,
+/obj/structure/cable,
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 8
 	},
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
-/obj/structure/cable,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "ftS" = (
@@ -489,6 +582,14 @@
 /obj/machinery/vending/wallmed/directional/south,
 /obj/structure/cable,
 /obj/machinery/power/apc/auto_name/directional/south,
+/obj/item/storage/box/rndboards/all{
+	pixel_w = -3;
+	pixel_z = 8
+	},
+/obj/item/storage/box/stockparts/basic{
+	pixel_w = 3;
+	pixel_z = 5
+	},
 /turf/open/floor/iron/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "ilA" = (
@@ -523,13 +624,6 @@
 /obj/item/reagent_containers/cup/glass/waterbottle{
 	pixel_x = -7;
 	pixel_y = 4
-	},
-/obj/item/reagent_containers/condiment/saltshaker{
-	pixel_y = 29;
-	pixel_x = 7
-	},
-/obj/item/reagent_containers/condiment/peppermill{
-	pixel_y = 28
 	},
 /turf/open/floor/iron/small,
 /area/shuttle/voidcrew/gemogee/bridge)
@@ -600,6 +694,7 @@
 /obj/machinery/computer/cryopod{
 	pixel_y = 24
 	},
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/catwalk_floor/iron_smooth,
 /area/shuttle/voidcrew/gemogee/north_module)
 "kEB" = (
@@ -609,6 +704,7 @@
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 9
 	},
+/obj/effect/turf_decal/siding/thinplating/corner,
 /turf/open/floor/iron/freezer,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "kEV" = (
@@ -730,18 +826,22 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
 	},
+/obj/structure/cable,
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 8
 	},
 /obj/effect/turf_decal/trimline/neutral/filled/warning{
 	dir = 4
 	},
-/obj/structure/cable,
+/obj/machinery/power/terminal{
+	dir = 8
+	},
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "noj" = (
 /obj/structure/cable,
 /obj/machinery/light/small/directional/north,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/iron,
 /area/shuttle/voidcrew/gemogee/modular_wwings)
 "npe" = (
@@ -1027,6 +1127,10 @@
 	},
 /turf/open/floor/plating,
 /area/shuttle/voidcrew/gemogee/engine_bays)
+"svP" = (
+/obj/machinery/camera/autoname/directional/north,
+/turf/open/floor/iron,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "sFU" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 8
@@ -1045,7 +1149,24 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/light/small/directional/south,
+/obj/item/circuitboard/machine/autolathe,
+/obj/structure/closet/cardboard,
+/obj/machinery/power/terminal{
+	dir = 8
+	},
 /obj/structure/cable,
+/obj/item/circuitboard/machine/ore_silo{
+	pixel_y = -9;
+	pixel_x = 4
+	},
+/obj/item/stack/sheet/plasteel/twenty{
+	pixel_x = -4
+	},
+/obj/item/stack/sheet/glass{
+	amount = 40;
+	pixel_x = 3;
+	pixel_y = -4
+	},
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "tdV" = (
@@ -1160,6 +1281,7 @@
 	},
 /obj/machinery/power/apc/auto_name/directional/east,
 /obj/structure/cable,
+/obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/iron/smooth_large,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "vTz" = (
@@ -1349,7 +1471,7 @@ omG
 ftS
 ftS
 ftS
-mVK
+deO
 mVK
 sFU
 ftS
@@ -1415,7 +1537,7 @@ ftS
 ftS
 ftS
 tSy
-lsQ
+aKh
 ilA
 qsB
 koL
@@ -1631,7 +1753,7 @@ pKr
 gFk
 iYs
 vmg
-dxv
+svP
 dxv
 cij
 omG

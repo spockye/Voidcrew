@@ -41,6 +41,7 @@
 
 /datum/ship_upgrade_module/gemogee_hunter_bay
 	part_cost = list()
+	job_slots_add_by_theme = list("standard" = list(list(name = "Bounty Hunter", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_14, category = "Security", slots = 1)))
 	id = "hunter_bay"
 	name = "Hunter Bay"
 	slot = "ship_bay"
@@ -180,11 +181,11 @@
 
 /datum/ship_upgrade_module/gemogee_medical_ship_bay_basic
 	id = "medical_ship_bay_basic"
-	name = "Medical ship bay"
+	name = "Medical hunter bay"
 	slot = "medical_ship_bay"
 	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
 	for_theme = list("medical_runner")
-	map_file = "gemogee/medical_ship_bay_basic.dmm"
+	map_file = "gemogee/medical_hunter_bay.dmm"
 	is_default = TRUE
 
 /datum/ship_upgrade_module/gemogee_surgical_bay
