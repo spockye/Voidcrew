@@ -6,6 +6,7 @@
 	},
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/textured_large,
 /area/shuttle/voidcrew/gemogee/south_module)
 "afY" = (
@@ -71,6 +72,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/herringbone,
 /area/shuttle/voidcrew/gemogee/north_module)
 "bAY" = (
@@ -114,6 +116,10 @@
 "cAt" = (
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/south_module)
+"cKM" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/catwalk_floor/iron_dark,
+/area/shuttle/voidcrew/gemogee/main_bay)
 "cOm" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
@@ -158,6 +164,7 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "cSv" = (
@@ -183,6 +190,7 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "dnR" = (
@@ -190,6 +198,7 @@
 	name = "tactical chair";
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/voidcrew/gemogee/bridge)
 "dqI" = (
@@ -199,6 +208,7 @@
 /obj/machinery/computer/voidcrew_cargo{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "dto" = (
@@ -207,6 +217,10 @@
 	},
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/modular_wwings)
+"dxd" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/mineral/plastitanium/red,
+/area/shuttle/voidcrew/gemogee/south_module)
 "dxK" = (
 /obj/structure/table,
 /obj/item/screwdriver{
@@ -329,6 +343,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark/corner{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/herringbone,
 /area/shuttle/voidcrew/gemogee/north_module)
 "fFs" = (
@@ -389,6 +404,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "hau" = (
@@ -410,11 +426,16 @@
 	density = 0
 	},
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "hPh" = (
 /turf/open/floor/mineral/plastitanium/red,
 /area/shuttle/voidcrew/gemogee/south_module)
+"hSE" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/dark/herringbone,
+/area/shuttle/voidcrew/gemogee/main_bay)
 "idn" = (
 /turf/closed/wall/mineral/plastitanium/nodiagonal,
 /area/shuttle/voidcrew/gemogee/south_module)
@@ -433,11 +454,26 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "iud" = (
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/modular_wwings)
+"iAs" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark,
+/obj/effect/turf_decal/trimline/red/warning,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/dark,
+/area/shuttle/voidcrew/gemogee/main_bay)
 "iLv" = (
 /turf/closed/wall/mineral/plastitanium,
 /area/shuttle/voidcrew/gemogee/modular_wwings)
@@ -510,9 +546,11 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "kuL" = (
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/voidcrew/gemogee/bridge)
 "kLd" = (
@@ -554,6 +592,7 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "leZ" = (
@@ -680,6 +719,7 @@
 /obj/effect/decal/cleanable/glass/plastitanium/screws,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/textured,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "mSP" = (
@@ -714,6 +754,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "nEx" = (
@@ -825,6 +866,7 @@
 	dir = 4
 	},
 /obj/machinery/firealarm/directional/north,
+/obj/effect/decal/cleanable/cobweb,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "opD" = (
@@ -906,6 +948,7 @@
 /obj/machinery/power/terminal{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "ptL" = (
@@ -929,6 +972,7 @@
 /obj/item/bedsheet/brown,
 /obj/structure/curtain/bounty,
 /obj/machinery/firealarm/directional/north,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood,
 /area/shuttle/voidcrew/gemogee/north_module)
 "pJv" = (
@@ -980,10 +1024,6 @@
 /obj/item/reagent_containers/cup/glass/waterbottle{
 	pixel_x = -7;
 	pixel_y = 4
-	},
-/obj/item/reagent_containers/condiment/saltshaker{
-	pixel_y = 29;
-	pixel_x = 7
 	},
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
@@ -1050,6 +1090,7 @@
 	dir = 1
 	},
 /obj/machinery/camera/autoname/directional/west,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/textured,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "rom" = (
@@ -1078,6 +1119,7 @@
 /obj/item/kirbyplants/organic/plant4{
 	pixel_y = 21
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "ryD" = (
@@ -1095,12 +1137,21 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/dark,
+/area/shuttle/voidcrew/gemogee/main_bay)
+"rLm" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "rQn" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/voidcrew/gemogee/bridge)
 "rTa" = (
@@ -1118,6 +1169,7 @@
 "rTN" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/textured,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "six" = (
@@ -1160,6 +1212,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/herringbone,
 /area/shuttle/voidcrew/gemogee/north_module)
 "sLl" = (
@@ -1205,6 +1258,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "tsN" = (
@@ -1227,12 +1281,14 @@
 /obj/effect/turf_decal/siding/dark,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "tzm" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/textured_half,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "tSg" = (
@@ -1241,6 +1297,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
 	},
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/textured_large,
 /area/shuttle/voidcrew/gemogee/south_module)
 "ubJ" = (
@@ -1373,6 +1430,7 @@
 "wid" = (
 /obj/machinery/holopad,
 /obj/effect/turf_decal/tile/dark_blue/diagonal_centre,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/voidcrew/gemogee/bridge)
 "wkh" = (
@@ -1421,6 +1479,8 @@
 	pixel_x = -18
 	},
 /obj/structure/cable,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/smooth_large,
 /area/shuttle/voidcrew/gemogee/north_module)
 "xpW" = (
@@ -1457,6 +1517,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark/corner,
 /obj/structure/cable,
 /obj/machinery/power/apc/auto_name/directional/west,
+/obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark/herringbone,
 /area/shuttle/voidcrew/gemogee/north_module)
 "xWu" = (
@@ -1479,6 +1540,10 @@
 /obj/machinery/airalarm/directional/south,
 /turf/open/floor/iron/dark/herringbone,
 /area/shuttle/voidcrew/gemogee/north_module)
+"yeD" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/pod/dark,
+/area/shuttle/voidcrew/gemogee/main_bay)
 "yla" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 8
@@ -1591,7 +1656,7 @@ pvR
 qRN
 swn
 pjz
-xWu
+rLm
 uSz
 swn
 uEt
@@ -1654,8 +1719,8 @@ fFs
 hau
 nko
 diX
-eqH
-ltm
+cKM
+iAs
 xpW
 kLd
 idn
@@ -1681,7 +1746,7 @@ lQe
 lYV
 bgx
 tSg
-hPh
+dxd
 hPh
 awd
 sNM
@@ -1698,7 +1763,7 @@ nko
 pJR
 eqH
 ltm
-xpW
+yeD
 xpW
 idn
 abp
@@ -1736,7 +1801,7 @@ ghZ
 fFs
 fFs
 jNN
-nko
+hSE
 pnL
 mFV
 rom

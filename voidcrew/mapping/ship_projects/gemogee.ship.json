@@ -363,9 +363,7 @@
     "theme/industrial_cracker": {
       "combat": 100
     },
-    "theme/medical_runner": {
-      "combat": 100
-    }
+    "theme/medical_runner": {}
   },
   "PortDirection": 2
 }
