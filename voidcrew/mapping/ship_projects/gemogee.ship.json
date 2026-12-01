@@ -1,7 +1,7 @@
 {
   "Version": 1,
   "ID": "gemogee",
-  "Description": "A smaller ship, design for speed and modularity. You often find it in the hands of aspiring salvager, medic, pirate and bounty hunter crews. ",
+  "Description": "A smaller ship, designed for speed and modularity. You often find it in the hands of aspiring salvager, medic, pirate and bounty hunter crews. ",
   "Hull": {
     "Type": "/datum/map_template/shuttle/voidcrew/gemogee",
     "Name": "Gemogee-Class Runner",
@@ -45,7 +45,7 @@
         "ID": "industrial_cracker",
         "Name": "Industrial Cracker",
         "Suffix": "gemogee_industrial_cracker",
-        "Description": "A converted Gemogee, designed to assist in salvaging, mining and industrial work. Also a great disguise for bounty hunters!",
+        "Description": "A converted Gemogee, designed to assist in salvaging, mining and industrial work. Also a great disguise for bounty hunters!\nDO    NOT     SELECT    THIS    VERSION",
         "Slots": [],
         "Default": false
       }

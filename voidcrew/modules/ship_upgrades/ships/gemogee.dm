@@ -28,7 +28,7 @@
 	template_suffix = "gemogee_industrial_cracker"
 	is_default = FALSE
 	upgrade_slot_ids = list()
-	desc = "A converted Gemogee, designed to assist in salvaging, mining and industrial work. Also a great disguise for bounty hunters!"
+	desc = "A converted Gemogee, designed to assist in salvaging, mining and industrial work. Also a great disguise for bounty hunters!\nDO    NOT     SELECT    THIS    VERSION"
 
 /datum/ship_upgrade_module/gemogee_ship_bay_basic
 	id = "ship_bay_basic"

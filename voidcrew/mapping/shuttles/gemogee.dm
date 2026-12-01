@@ -1,6 +1,6 @@
 /datum/map_template/shuttle/voidcrew/gemogee
 	name = "Gemogee-Class Runner"
-	catalog_desc = "A smaller ship, design for speed and modularity. You often find it in the hands of aspiring salvager, medic, pirate and bounty hunter crews. "
+	catalog_desc = "A smaller ship, designed for speed and modularity. You often find it in the hands of aspiring salvager, medic, pirate and bounty hunter crews. "
 	suffix = "gemogee_bounty_hunter_black"
 	short_name = "Gemogee-Class Runner"
 	part_requirements = list()
