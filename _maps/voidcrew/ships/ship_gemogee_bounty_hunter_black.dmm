@@ -106,7 +106,7 @@
 "cjY" = (
 /obj/structure/lattice,
 /turf/open/floor/engine/hull/reinforced,
-/area/template_noop)
+/area/shuttle/voidcrew/gemogee/engine_bays)
 "crZ" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/dark/textured_large,
@@ -830,8 +830,8 @@
 /turf/template_noop,
 /area/template_noop)
 "oPK" = (
-/turf/closed/wall/mineral/plastitanium/nodiagonal,
-/area/template_noop)
+/turf/open/floor/engine/hull/reinforced,
+/area/shuttle/voidcrew/gemogee/engine_bays)
 "oYc" = (
 /obj/structure/table,
 /obj/item/storage/fancy/donut_box{
@@ -1308,6 +1308,9 @@
 	},
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
+"uqB" = (
+/turf/open/floor/engine/hull/reinforced,
+/area/shuttle/voidcrew/gemogee/bridge)
 "uEt" = (
 /obj/structure/closet/wall/engineering/directional/east,
 /obj/item/clothing/glasses/meson/engine,
@@ -1401,7 +1404,7 @@
 /area/shuttle/voidcrew/gemogee/modular_wwings)
 "wCn" = (
 /turf/open/floor/engine/hull/reinforced,
-/area/template_noop)
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "xhI" = (
 /obj/structure/fluff/paper/stack{
 	dir = 4;
@@ -1504,7 +1507,7 @@
 
 (1,1,1) = {"
 oLl
-wCn
+oPK
 oLl
 cjY
 jBk
@@ -1525,7 +1528,7 @@ oLl
 "}
 (2,1,1) = {"
 oLl
-wCn
+oPK
 oLl
 leZ
 flj
@@ -1535,11 +1538,11 @@ leZ
 oLl
 oLl
 oLl
-oPK
+leZ
 flj
 flj
 flj
-oPK
+leZ
 oLl
 oLl
 oLl
@@ -1888,11 +1891,11 @@ gug
 iud
 iud
 bhX
-wCn
+uqB
 oLl
 oLl
 oLl
-wCn
+uqB
 bhX
 iud
 iud

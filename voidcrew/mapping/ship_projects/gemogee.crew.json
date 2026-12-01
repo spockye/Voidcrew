@@ -91,6 +91,217 @@
         "Belt": null,
         "Extra": null
       }
+    ],
+    "theme/medical_runner": [
+      {
+        "ID": "job_9",
+        "Name": "Captain",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_9",
+        "BaseOutfit": "/datum/outfit/job/captain",
+        "Category": "Command",
+        "Slots": 1,
+        "Officer": true,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/waistcoat",
+          "glasses": "/obj/item/clothing/glasses/thermal/eyepatch",
+          "gloves": "/obj/item/clothing/gloves/color/light_brown",
+          "head": "/obj/item/clothing/head/beret/cargo",
+          "mask": "/obj/item/clothing/mask/gas/sechailer/swat/spacepol",
+          "neck": "/obj/item/clothing/neck/scarf/black",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/marine/sulaco",
+          "uniform": "/obj/item/clothing/under/syndicate"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_10",
+        "Name": "Crew",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_10",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Assistant",
+        "Slots": 1,
+        "Officer": false,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/armband",
+          "glasses": "/obj/item/clothing/glasses/hud/spacecop",
+          "gloves": "/obj/item/clothing/gloves/color/plasmaman/black",
+          "head": "/obj/item/clothing/head/beret/sec/navyofficer",
+          "mask": "/obj/item/clothing/mask/russian_balaclava",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "uniform": "/obj/item/clothing/under/chameleon"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_11",
+        "Name": "Paramedic",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_11",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Medical",
+        "Slots": 1,
+        "Officer": false,
+        "Equipment": {
+          "glasses": "/obj/item/clothing/glasses/hud/health/sunglasses",
+          "gloves": "/obj/item/clothing/gloves/color/white",
+          "head": "/obj/item/clothing/head/beret/medical",
+          "l_hand": "/obj/item/storage/medkit/surgery",
+          "mask": "/obj/item/clothing/mask/balaclava",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "uniform": "/obj/item/clothing/under/color/blue"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_12",
+        "Name": "Technician",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_12",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Engineering",
+        "Slots": 1,
+        "Officer": false,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/armband/engine",
+          "belt": "/obj/item/storage/belt/utility/full",
+          "glasses": "/obj/item/clothing/glasses/meson/engine",
+          "gloves": "/obj/item/clothing/gloves/combat",
+          "head": "/obj/item/clothing/head/beanie/orange",
+          "mask": "/obj/item/clothing/mask/balaclava",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "uniform": "/obj/item/clothing/under/color/brown"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_13",
+        "Name": "Surgeon",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_13",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Medical",
+        "Slots": 1,
+        "Officer": false,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/waistcoat",
+          "back": "/obj/item/storage/backpack/medic",
+          "belt": "/obj/item/storage/belt/medical",
+          "ears": "/obj/item/radio/headset/headset_med",
+          "glasses": "/obj/item/clothing/glasses/hud/health/sunglasses",
+          "gloves": "/obj/item/clothing/gloves/latex",
+          "head": "/obj/item/clothing/head/utility/surgerycap",
+          "l_pocket": "/obj/item/storage/medkit/surgery_syndie",
+          "mask": "/obj/item/clothing/mask/surgical",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/apron/surgical",
+          "suit_store": "/obj/item/autosurgeon/medical_hud",
+          "uniform": "/obj/item/clothing/under/chameleon"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      }
+    ],
+    "theme/standard": [
+      {
+        "ID": "job_5",
+        "Name": "Captain",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_5",
+        "BaseOutfit": "/datum/outfit/job/captain",
+        "Category": "Command",
+        "Slots": 1,
+        "Officer": true,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/waistcoat",
+          "glasses": "/obj/item/clothing/glasses/thermal/eyepatch",
+          "gloves": "/obj/item/clothing/gloves/color/light_brown",
+          "head": "/obj/item/clothing/head/beret/cargo",
+          "mask": "/obj/item/clothing/mask/gas/sechailer/swat/spacepol",
+          "neck": "/obj/item/clothing/neck/scarf/black",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/marine/sulaco",
+          "uniform": "/obj/item/clothing/under/syndicate"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_6",
+        "Name": "Crew",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_6",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Assistant",
+        "Slots": 2,
+        "Officer": false,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/armband",
+          "glasses": "/obj/item/clothing/glasses/hud/spacecop",
+          "gloves": "/obj/item/clothing/gloves/color/plasmaman/black",
+          "head": "/obj/item/clothing/head/beret/sec/navyofficer",
+          "mask": "/obj/item/clothing/mask/russian_balaclava",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "uniform": "/obj/item/clothing/under/chameleon"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_7",
+        "Name": "Paramedic",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_7",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Medical",
+        "Slots": 1,
+        "Officer": false,
+        "Equipment": {
+          "glasses": "/obj/item/clothing/glasses/hud/health/sunglasses",
+          "gloves": "/obj/item/clothing/gloves/color/white",
+          "head": "/obj/item/clothing/head/beret/medical",
+          "l_hand": "/obj/item/storage/medkit/surgery",
+          "mask": "/obj/item/clothing/mask/balaclava",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "uniform": "/obj/item/clothing/under/color/blue"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      },
+      {
+        "ID": "job_8",
+        "Name": "Technician",
+        "Outfit": "/datum/outfit/job/workshop_gemogee_job_8",
+        "BaseOutfit": "/datum/outfit/job/assistant",
+        "Category": "Engineering",
+        "Slots": 1,
+        "Officer": false,
+        "Equipment": {
+          "accessory": "/obj/item/clothing/accessory/armband/engine",
+          "belt": "/obj/item/storage/belt/utility/full",
+          "glasses": "/obj/item/clothing/glasses/meson/engine",
+          "gloves": "/obj/item/clothing/gloves/combat",
+          "head": "/obj/item/clothing/head/beanie/orange",
+          "mask": "/obj/item/clothing/mask/balaclava",
+          "shoes": "/obj/item/clothing/shoes/jackboots",
+          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "uniform": "/obj/item/clothing/under/color/brown"
+        },
+        "Backpack": null,
+        "Belt": null,
+        "Extra": null
+      }
     ]
   }
 }
