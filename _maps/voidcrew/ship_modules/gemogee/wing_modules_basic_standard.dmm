@@ -1,4 +1,14 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"acG" = (
+/obj/machinery/button/door{
+	dir = 4;
+	id = "gemogee_general_shutters";
+	name = "Window Shutters";
+	pixel_x = 10;
+	pixel_y = 20
+	},
+/turf/template_noop,
+/area/template_noop)
 "aiM" = (
 /obj/effect/spawner/random/structure/crate,
 /turf/open/floor/engine/hull/reinforced,
@@ -422,7 +432,7 @@ mGY
 kYb
 kKN
 uIu
-uIu
+acG
 uIu
 uIu
 uIu

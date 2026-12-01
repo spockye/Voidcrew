@@ -63,6 +63,14 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/iron/smooth_large,
 /area/shuttle/voidcrew/gemogee/engine_bays)
+"aCJ" = (
+/obj/effect/spawner/structure/window/reinforced/shuttle,
+/obj/machinery/door/poddoor/preopen{
+	id = "gemogee_general_shutters";
+	name = "blast windows"
+	},
+/turf/open/floor/plating,
+/area/shuttle/voidcrew/gemogee/bridge)
 "aDU" = (
 /obj/effect/turf_decal/trimline/red/line,
 /obj/effect/turf_decal/arrows/white{
@@ -375,6 +383,13 @@
 /obj/effect/turf_decal/siding/dark{
 	dir = 1
 	},
+/obj/machinery/button/door{
+	dir = 4;
+	id = "gemogee_general_shutters";
+	name = "Window Shutters";
+	pixel_x = 10;
+	pixel_y = 20
+	},
 /turf/open/floor/iron/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "eVk" = (
@@ -440,10 +455,6 @@
 /obj/item/radio/intercom/directional/south,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
-"fDR" = (
-/obj/effect/spawner/structure/window/reinforced/shuttle,
-/turf/open/floor/plating,
-/area/shuttle/voidcrew/gemogee/bridge)
 "gcK" = (
 /turf/open/floor/catwalk_floor/iron,
 /area/shuttle/voidcrew/gemogee/main_bay)
@@ -503,6 +514,13 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/button/door{
+	dir = 8;
+	id = "gemogee_cargo";
+	name = "Blast Door Control";
+	pixel_x = -23;
+	pixel_y = 23
+	},
 /turf/open/floor/iron,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "hdZ" = (
@@ -976,6 +994,10 @@
 /area/shuttle/voidcrew/gemogee/south_module)
 "plH" = (
 /obj/effect/spawner/structure/window/reinforced/shuttle,
+/obj/machinery/door/poddoor/preopen{
+	id = "gemogee_general_shutters";
+	name = "blast windows"
+	},
 /turf/open/floor/plating,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "pIK" = (
@@ -993,6 +1015,13 @@
 	},
 /turf/open/floor/mineral/titanium/blue,
 /area/shuttle/voidcrew/gemogee/bridge)
+"qbP" = (
+/obj/machinery/door/poddoor/preopen{
+	id = "gemogee_general_shutters";
+	name = "blast windows"
+	},
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "qmM" = (
 /obj/machinery/light/directional/south,
 /turf/open/floor/iron/herringbone,
@@ -1319,6 +1348,30 @@
 "wCt" = (
 /turf/closed/wall/mineral/titanium,
 /area/shuttle/voidcrew/gemogee/south_module)
+"wNp" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/warning{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/warning{
+	dir = 4
+	},
+/obj/machinery/door/poddoor{
+	dir = 4;
+	id = "gemogee_hangar"
+	},
+/obj/structure/fans/tiny,
+/obj/structure/fans/tiny,
+/obj/structure/extinguisher_cabinet/directional/north{
+	pixel_x = -3
+	},
+/turf/open/floor/pod/dark,
+/area/shuttle/voidcrew/gemogee/main_bay)
 "wQW" = (
 /obj/effect/decal/cleanable/greenglow,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/brown/hidden/layer4,
@@ -1475,7 +1528,7 @@ deO
 mVK
 sFU
 ftS
-ojK
+wNp
 oBB
 ojK
 ftS
@@ -1663,11 +1716,11 @@ okm
 okm
 dxv
 vmg
-fDR
+aCJ
 kEV
 vmg
 kKc
-fDR
+aCJ
 vmg
 dxv
 jse
@@ -1725,7 +1778,7 @@ gOf
 cij
 noj
 dxv
-fDR
+aCJ
 xnC
 hjg
 npL
@@ -1743,7 +1796,7 @@ omG
 omG
 omG
 omG
-cij
+qbP
 dxv
 dxv
 vmg
@@ -1764,15 +1817,15 @@ omG
 omG
 omG
 omG
-cij
+qbP
 dxv
 dxv
 vmg
-fDR
+aCJ
 vum
 ebm
 kPv
-fDR
+aCJ
 vmg
 dxv
 dxv
@@ -1789,11 +1842,11 @@ cij
 dxv
 dxv
 vmg
-fDR
-fDR
-fDR
-fDR
-fDR
+aCJ
+aCJ
+aCJ
+aCJ
+aCJ
 vmg
 dxv
 dxv
