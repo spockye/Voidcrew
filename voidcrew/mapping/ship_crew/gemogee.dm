@@ -147,6 +147,7 @@
 	gloves = /obj/item/clothing/gloves/color/light_brown
 	shoes = /obj/item/clothing/shoes/jackboots
 	accessory = /obj/item/clothing/accessory/waistcoat
+	backpack_contents = list(/obj/item/melee/baton/telescopic/gold = 1, /obj/item/storage/medkit/tactical = 1, /obj/item/storage/medkit/toxin = 1)
 
 /datum/outfit/job/workshop_gemogee_job_9/pre_equip(mob/living/carbon/human/H, visuals_only = FALSE)
 	. = ..()
@@ -159,6 +160,7 @@
 	gloves = /obj/item/clothing/gloves/color/light_brown
 	shoes = /obj/item/clothing/shoes/jackboots
 	accessory = /obj/item/clothing/accessory/waistcoat
+	backpack_contents = list(/obj/item/melee/baton/telescopic/gold = 1, /obj/item/storage/medkit/tactical = 1, /obj/item/storage/medkit/toxin = 1)
 
 /datum/outfit/job/workshop_gemogee_job_10
 	parent_type = /datum/outfit/job/assistant
@@ -276,6 +278,7 @@
 	gloves = /obj/item/clothing/gloves/color/light_brown
 	shoes = /obj/item/clothing/shoes/jackboots
 	accessory = /obj/item/clothing/accessory/waistcoat
+	backpack_contents = list(/obj/item/ammo_box/magazine/m9mm = 1, /obj/item/gun/ballistic/automatic/pistol = 1, /obj/item/knife/combat = 1, /obj/item/melee/baton/telescopic/gold = 1)
 
 /datum/outfit/job/workshop_gemogee_job_5/pre_equip(mob/living/carbon/human/H, visuals_only = FALSE)
 	. = ..()
@@ -288,6 +291,7 @@
 	gloves = /obj/item/clothing/gloves/color/light_brown
 	shoes = /obj/item/clothing/shoes/jackboots
 	accessory = /obj/item/clothing/accessory/waistcoat
+	backpack_contents = list(/obj/item/ammo_box/magazine/m9mm = 1, /obj/item/gun/ballistic/automatic/pistol = 1, /obj/item/knife/combat = 1, /obj/item/melee/baton/telescopic/gold = 1)
 
 /datum/outfit/job/workshop_gemogee_job_6
 	parent_type = /datum/outfit/job/assistant

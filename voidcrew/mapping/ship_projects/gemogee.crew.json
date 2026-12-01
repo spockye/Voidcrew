@@ -112,7 +112,11 @@
           "suit": "/obj/item/clothing/suit/armor/vest/marine/sulaco",
           "uniform": "/obj/item/clothing/under/syndicate"
         },
-        "Backpack": null,
+        "Backpack": {
+          "/obj/item/melee/baton/telescopic/gold": 1,
+          "/obj/item/storage/medkit/tactical": 1,
+          "/obj/item/storage/medkit/toxin": 1
+        },
         "Belt": null,
         "Extra": null
       },
@@ -231,7 +235,12 @@
           "suit": "/obj/item/clothing/suit/armor/vest/marine/sulaco",
           "uniform": "/obj/item/clothing/under/syndicate"
         },
-        "Backpack": null,
+        "Backpack": {
+          "/obj/item/ammo_box/magazine/m9mm": 1,
+          "/obj/item/gun/ballistic/automatic/pistol": 1,
+          "/obj/item/knife/combat": 1,
+          "/obj/item/melee/baton/telescopic/gold": 1
+        },
         "Belt": null,
         "Extra": null
       },
