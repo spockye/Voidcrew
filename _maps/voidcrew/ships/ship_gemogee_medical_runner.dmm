@@ -61,6 +61,8 @@
 	dir = 8
 	},
 /obj/machinery/light/small/directional/east,
+/obj/machinery/power/terminal,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "aCJ" = (
@@ -152,6 +154,8 @@
 	dir = 8
 	},
 /obj/structure/cable,
+/obj/item/stack/sheet/mineral/uranium/five,
+/obj/item/stack/sheet/mineral/uranium/five,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "bIu" = (
