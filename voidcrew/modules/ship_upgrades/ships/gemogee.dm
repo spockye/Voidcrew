@@ -30,15 +30,6 @@
 	upgrade_slot_ids = list()
 	desc = "A converted Gemogee, designed to assist in salvaging, mining and industrial work. Also a great disguise for bounty hunters!\nDO    NOT     SELECT    THIS    VERSION"
 
-/datum/ship_upgrade_module/gemogee_ship_bay_basic
-	id = "ship_bay_basic"
-	name = "Ship Bay"
-	slot = "ship_bay"
-	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
-	for_theme = list("standard")
-	map_file = "gemogee/ship_bay_basic.dmm"
-	is_default = TRUE
-
 /datum/ship_upgrade_module/gemogee_hunter_bay
 	part_cost = list()
 	job_slots_add_by_theme = list("standard" = list(list(name = "Bounty Hunter", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_14, category = "Security", slots = 1)))
@@ -48,7 +39,7 @@
 	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
 	for_theme = list("standard")
 	map_file = "gemogee/hunter_bay.dmm"
-	is_default = FALSE
+	is_default = TRUE
 	desc = "Used by most bounty runners worth their salt. Comes with everything you need to catch those criminals."
 
 /datum/ship_upgrade_module/gemogee_medical_bay

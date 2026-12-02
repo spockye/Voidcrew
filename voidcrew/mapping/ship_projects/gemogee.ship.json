@@ -52,16 +52,6 @@
     ],
     "Modules": [
       {
-        "ID": "ship_bay_basic",
-        "Name": "Ship Bay",
-        "Slot": "ship_bay",
-        "File": "gemogee/ship_bay_basic.dmm",
-        "Themes": [
-          "standard"
-        ],
-        "Default": true
-      },
-      {
         "ID": "hunter_bay",
         "Name": "Hunter Bay",
         "Slot": "ship_bay",
@@ -70,7 +60,7 @@
         "Themes": [
           "standard"
         ],
-        "Default": false
+        "Default": true
       },
       {
         "ID": "medical_bay",

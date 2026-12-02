@@ -96,6 +96,20 @@
 /obj/structure/cable,
 /turf/open/floor/mineral/plastitanium,
 /area/shuttle/voidcrew/gemogee/bridge)
+"bPV" = (
+/obj/docking_port/mobile/voidcrew/gemogee{
+	dir = 2;
+	port_direction = 1;
+	preferred_direction = 1
+	},
+/obj/effect/turf_decal/siding/thinplating,
+/obj/effect/turf_decal/stripes/line{
+	dir = 1
+	},
+/obj/structure/fans/tiny,
+/obj/machinery/door/airlock/external,
+/turf/open/floor/iron/smooth,
+/area/shuttle/voidcrew/gemogee/engine_bays)
 "bSP" = (
 /obj/effect/turf_decal/siding/dark/corner{
 	dir = 4
@@ -273,20 +287,17 @@
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
 "enT" = (
-/obj/structure/sink{
-	pixel_y = 23;
-	pixel_x = -8
-	},
-/obj/structure/toilet{
+/obj/effect/turf_decal/siding/thinplating{
 	dir = 8
 	},
-/obj/effect/turf_decal/siding/thinplating/end{
+/obj/effect/turf_decal/stripes/line{
 	dir = 4
 	},
-/obj/machinery/light/small/directional/south{
-	pixel_x = -7
+/obj/effect/turf_decal/arrows{
+	dir = 8
 	},
-/turf/open/floor/iron/freezer,
+/obj/structure/tank_dispenser,
+/turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "eqH" = (
 /turf/open/floor/catwalk_floor/iron_dark,
@@ -429,6 +440,14 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
+"hgR" = (
+/obj/effect/turf_decal/caution,
+/obj/structure/handrail{
+	dir = 4
+	},
+/obj/structure/closet/wall/emergency/directional/west,
+/turf/open/floor/iron/large,
+/area/shuttle/voidcrew/gemogee/engine_bays)
 "hPh" = (
 /turf/open/floor/mineral/plastitanium/red,
 /area/shuttle/voidcrew/gemogee/south_module)
@@ -622,9 +641,13 @@
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "lwp" = (
-/obj/machinery/door/airlock/public,
-/obj/effect/turf_decal/siding/thinplating/end,
-/turf/open/floor/iron/freezer,
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 1
+	},
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/turf_decal/caution/stand_clear/white,
+/obj/machinery/door/airlock/external,
+/turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "lQe" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
@@ -1059,30 +1082,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/textured,
 /area/shuttle/voidcrew/gemogee/engine_bays)
-"qVW" = (
-/obj/effect/turf_decal/siding/dark{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 8
-	},
-/obj/effect/turf_decal/trimline/neutral/warning{
-	dir = 8
-	},
-/obj/effect/turf_decal/trimline/neutral/warning{
-	dir = 4
-	},
-/obj/docking_port/mobile/voidcrew/squab{
-	dir = 8
-	},
-/obj/structure/fans/tiny,
-/obj/structure/fans/tiny,
-/obj/machinery/door/poddoor{
-	id = "gemogee_cargo";
-	name = "Cargo Bay Blast Door"
-	},
-/turf/open/floor/pod/dark,
-/area/shuttle/voidcrew/gemogee/main_bay)
 "raJ" = (
 /obj/structure/chair/office/light,
 /obj/structure/cable,
@@ -1262,14 +1261,10 @@
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "tsN" = (
-/obj/machinery/shower{
-	pixel_y = 10
+/obj/structure/handrail{
+	dir = 4
 	},
-/obj/effect/turf_decal/siding/thinplating{
-	dir = 9
-	},
-/obj/effect/turf_decal/siding/thinplating/corner,
-/turf/open/floor/iron/freezer,
+/turf/open/floor/iron/large,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "ttS" = (
 /obj/effect/turf_decal/siding/dark/corner{
@@ -1415,6 +1410,20 @@
 	},
 /turf/open/floor/plating,
 /area/shuttle/voidcrew/gemogee/north_module)
+"vqI" = (
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 8
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/arrows{
+	dir = 8
+	},
+/obj/machinery/light/small/directional/east,
+/obj/structure/closet/firecloset/full,
+/turf/open/floor/iron/smooth,
+/area/shuttle/voidcrew/gemogee/engine_bays)
 "vIJ" = (
 /obj/structure/lattice,
 /obj/machinery/atmospherics/components/unary/outlet_injector/on/layer2{
@@ -1626,7 +1635,7 @@ oLl
 oLl
 "}
 (3,1,1) = {"
-oLl
+leZ
 leZ
 leZ
 leZ
@@ -1635,7 +1644,7 @@ kSq
 yla
 jNN
 sLl
-qVW
+mNJ
 mNJ
 jNN
 cOm
@@ -1647,8 +1656,8 @@ leZ
 oLl
 "}
 (4,1,1) = {"
-oLl
-leZ
+bPV
+hgR
 tsN
 lwp
 mss
@@ -1668,8 +1677,8 @@ nKJ
 oLl
 "}
 (5,1,1) = {"
-oLl
 leZ
+vqI
 enT
 leZ
 rTa
