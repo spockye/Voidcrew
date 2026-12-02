@@ -11,7 +11,7 @@
 
 /datum/ship_theme/gemogee_medical_runner
 	part_cost = list()
-	job_slots = list(list(name = "Captain", officer = TRUE, outfit = /datum/outfit/job/workshop_gemogee_job_9, category = "Command", slots = 1), list(name = "Crew", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_10, category = "Assistant", slots = 1), list(name = "Paramedic", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_11, category = "Medical", slots = 1), list(name = "Technician", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_12, category = "Engineering", slots = 1), list(name = "Surgeon", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_13, category = "Medical", slots = 1))
+	job_slots = list(list(name = "Captain", officer = TRUE, outfit = /datum/outfit/job/workshop_gemogee_job_9, category = "Command", slots = 1), list(name = "Paramedic", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_10, category = "Medical", slots = 2), list(name = "Technician", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_12, category = "Engineering", slots = 1), list(name = "Surgeon", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_13, category = "Medical", slots = 1))
 	id = "medical_runner"
 	name = "Medical Runner"
 	for_ship = /datum/map_template/shuttle/voidcrew/gemogee
