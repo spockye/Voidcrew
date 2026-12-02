@@ -229,6 +229,7 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 4
 	},
+/obj/machinery/light/directional/south,
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/modular_wwings)
 "dxd" = (
@@ -318,6 +319,10 @@
 	},
 /turf/open/floor/iron/dark/small,
 /area/shuttle/voidcrew/gemogee/bridge)
+"eSu" = (
+/obj/machinery/light/directional/south,
+/turf/open/floor/iron/dark/small,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "eZM" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 4
@@ -897,6 +902,13 @@
 /obj/machinery/light/directional/south,
 /turf/open/floor/pod/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
+"oKl" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/obj/machinery/light/directional/north,
+/turf/open/floor/iron/dark/small,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "oLl" = (
 /turf/template_noop,
 /area/template_noop)
@@ -1402,6 +1414,10 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
+"vmm" = (
+/obj/machinery/light/directional/north,
+/turf/open/floor/iron/dark/small,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "vpR" = (
 /obj/effect/spawner/structure/window/reinforced/plasma/plastitanium,
 /obj/machinery/door/poddoor/preopen{
@@ -1858,7 +1874,7 @@ pJv
 bSP
 iMd
 bhX
-dto
+oKl
 iud
 iud
 gug
@@ -1943,7 +1959,7 @@ ehT
 fVL
 bhX
 iud
-iud
+eSu
 gug
 oLl
 oLl
@@ -1954,8 +1970,8 @@ oLl
 oLl
 wCn
 gug
-iud
-iud
+vmm
+eSu
 bhX
 fVL
 fVL
@@ -1963,7 +1979,7 @@ fVL
 fVL
 fVL
 bhX
-iud
+vmm
 iud
 gug
 wCn

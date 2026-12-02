@@ -232,7 +232,7 @@
           "mask": "/obj/item/clothing/mask/gas/sechailer/swat/spacepol",
           "neck": "/obj/item/clothing/neck/scarf/black",
           "shoes": "/obj/item/clothing/shoes/jackboots",
-          "suit": "/obj/item/clothing/suit/armor/vest/marine/sulaco",
+          "suit": "/obj/item/clothing/suit/armor/vest/marine",
           "uniform": "/obj/item/clothing/under/syndicate"
         },
         "Backpack": {
@@ -257,9 +257,11 @@
           "glasses": "/obj/item/clothing/glasses/hud/spacecop",
           "gloves": "/obj/item/clothing/gloves/color/plasmaman/black",
           "head": "/obj/item/clothing/head/beret/sec/navyofficer",
+          "l_pocket": "/obj/item/restraints/handcuffs",
           "mask": "/obj/item/clothing/mask/russian_balaclava",
+          "r_pocket": "/obj/item/knife/combat/survival",
           "shoes": "/obj/item/clothing/shoes/jackboots",
-          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "suit": "/obj/item/clothing/suit/armor/vest/alt",
           "uniform": "/obj/item/clothing/under/chameleon"
         },
         "Backpack": null,
@@ -279,9 +281,10 @@
           "gloves": "/obj/item/clothing/gloves/color/white",
           "head": "/obj/item/clothing/head/beret/medical",
           "l_hand": "/obj/item/storage/medkit/surgery",
+          "l_pocket": "/obj/item/healthanalyzer",
           "mask": "/obj/item/clothing/mask/balaclava",
           "shoes": "/obj/item/clothing/shoes/jackboots",
-          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "suit": "/obj/item/clothing/suit/armor/vest/alt",
           "uniform": "/obj/item/clothing/under/color/blue"
         },
         "Backpack": null,
@@ -304,7 +307,7 @@
           "head": "/obj/item/clothing/head/beanie/orange",
           "mask": "/obj/item/clothing/mask/balaclava",
           "shoes": "/obj/item/clothing/shoes/jackboots",
-          "suit": "/obj/item/clothing/suit/armor/vest/old",
+          "suit": "/obj/item/clothing/suit/armor/vest/alt",
           "uniform": "/obj/item/clothing/under/color/brown"
         },
         "Backpack": null,

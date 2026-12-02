@@ -195,11 +195,15 @@
 /obj/structure/window/reinforced/spawner/directional/south{
 	dir = 4
 	},
-/obj/machinery/door/window/brigdoor/right/directional/south,
 /obj/structure/window/reinforced/spawner/directional/south{
 	dir = 8
 	},
 /obj/effect/turf_decal/trimline/purple,
+/obj/machinery/door/window/brigdoor/left/directional/east{
+	name = "Containment Pen #1";
+	req_access = list("xenobiology");
+	dir = 2
+	},
 /turf/open/floor/engine,
 /area/template_noop)
 "rNo" = (
@@ -345,11 +349,15 @@
 /obj/structure/window/reinforced/spawner/directional/south{
 	dir = 8
 	},
-/obj/machinery/door/window/brigdoor/left/directional/south,
 /obj/structure/window/reinforced/spawner/directional/south{
 	dir = 4
 	},
 /obj/effect/turf_decal/trimline/purple,
+/obj/machinery/door/window/brigdoor/left/directional/east{
+	name = "Containment Pen #1";
+	req_access = list("xenobiology");
+	dir = 2
+	},
 /turf/open/floor/engine,
 /area/template_noop)
 

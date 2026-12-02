@@ -828,6 +828,10 @@
 /obj/machinery/door/airlock/external,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
+"mvB" = (
+/obj/machinery/light/directional,
+/turf/open/floor/iron,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "mxX" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 1
@@ -1024,6 +1028,13 @@
 /obj/machinery/light/directional/south,
 /turf/open/floor/iron/herringbone,
 /area/shuttle/voidcrew/gemogee/main_bay)
+"qoX" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/obj/machinery/light/directional,
+/turf/open/floor/iron,
+/area/shuttle/voidcrew/gemogee/modular_wwings)
 "qsB" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 4
@@ -1751,7 +1762,7 @@ ckO
 cij
 dxv
 dxv
-rQi
+qoX
 vmg
 eLl
 vTz
@@ -1844,7 +1855,7 @@ kPv
 aCJ
 vmg
 dxv
-dxv
+mvB
 cij
 omG
 omG
