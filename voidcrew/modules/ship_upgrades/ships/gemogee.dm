@@ -171,6 +171,7 @@
 	desc = "Need to keep your research moving for legal purpouses? We've got you covered!"
 
 /datum/ship_upgrade_module/gemogee_medical_ship_bay_basic
+	job_slots_add_by_theme = list("medical_runner" = list(list(name = "Bounty Hunter", officer = FALSE, outfit = /datum/outfit/job/workshop_gemogee_job_11, category = "Security", slots = 1)))
 	id = "medical_ship_bay_basic"
 	name = "Medical hunter bay"
 	slot = "medical_ship_bay"

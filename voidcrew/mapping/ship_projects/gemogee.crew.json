@@ -337,6 +337,40 @@
           "Extra": null
         }
       ]
+    },
+    "medical_ship_bay_basic": {
+      "medical_runner": [
+        {
+          "ID": "job_11",
+          "Name": "Bounty Hunter",
+          "Outfit": "/datum/outfit/job/workshop_gemogee_job_11",
+          "BaseOutfit": "/datum/outfit/job/assistant",
+          "Category": "Security",
+          "Slots": 1,
+          "Officer": false,
+          "Equipment": {
+            "accessory": "/obj/item/clothing/accessory/armband",
+            "back": "/obj/item/storage/backpack/messenger/sec",
+            "belt": "/obj/item/storage/belt/security/full",
+            "ears": "/obj/item/radio/headset/headset_sec/alt",
+            "glasses": "/obj/item/clothing/glasses/hud/security/sunglasses/eyepatch",
+            "gloves": "/obj/item/clothing/gloves/color/black/security/blu",
+            "head": "/obj/item/clothing/head/beanie/black",
+            "l_hand": "/obj/item/modular_computer/pda/security",
+            "l_pocket": "/obj/item/reagent_containers/hypospray/medipen/atropine",
+            "mask": "/obj/item/clothing/mask/gas/sechailer",
+            "neck": "/obj/item/clothing/neck/tie/red",
+            "r_pocket": "/obj/item/ammo_box/magazine/m45",
+            "shoes": "/obj/item/clothing/shoes/jackboots/fast",
+            "suit": "/obj/item/clothing/suit/armor/bulletproof",
+            "suit_store": "/obj/item/gun/ballistic/automatic/pistol/m1911",
+            "uniform": "/obj/item/clothing/under/syndicate/combat"
+          },
+          "Backpack": {},
+          "Belt": null,
+          "Extra": null
+        }
+      ]
     }
   }
 }

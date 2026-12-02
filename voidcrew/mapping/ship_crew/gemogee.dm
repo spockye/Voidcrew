@@ -41,6 +41,47 @@
 	accessory = /obj/item/clothing/accessory/armband
 	backpack_contents = list()
 
+/datum/outfit/job/workshop_gemogee_job_11
+	parent_type = /datum/outfit/job/assistant
+	name = "Gemogee-Class Runner — Bounty Hunter"
+	uniform = /obj/item/clothing/under/syndicate/combat
+	suit = /obj/item/clothing/suit/armor/bulletproof
+	head = /obj/item/clothing/head/beanie/black
+	mask = /obj/item/clothing/mask/gas/sechailer
+	glasses = /obj/item/clothing/glasses/hud/security/sunglasses/eyepatch
+	ears = /obj/item/radio/headset/headset_sec/alt
+	neck = /obj/item/clothing/neck/tie/red
+	gloves = /obj/item/clothing/gloves/color/black/security/blu
+	shoes = /obj/item/clothing/shoes/jackboots/fast
+	back = /obj/item/storage/backpack/messenger/sec
+	belt = /obj/item/storage/belt/security/full
+	suit_store = /obj/item/gun/ballistic/automatic/pistol/m1911
+	l_pocket = /obj/item/reagent_containers/hypospray/medipen/atropine
+	r_pocket = /obj/item/ammo_box/magazine/m45
+	l_hand = /obj/item/modular_computer/pda/security
+	accessory = /obj/item/clothing/accessory/armband
+	backpack_contents = list()
+
+/datum/outfit/job/workshop_gemogee_job_11/pre_equip(mob/living/carbon/human/H, visuals_only = FALSE)
+	. = ..()
+	uniform = /obj/item/clothing/under/syndicate/combat
+	suit = /obj/item/clothing/suit/armor/bulletproof
+	head = /obj/item/clothing/head/beanie/black
+	mask = /obj/item/clothing/mask/gas/sechailer
+	glasses = /obj/item/clothing/glasses/hud/security/sunglasses/eyepatch
+	ears = /obj/item/radio/headset/headset_sec/alt
+	neck = /obj/item/clothing/neck/tie/red
+	gloves = /obj/item/clothing/gloves/color/black/security/blu
+	shoes = /obj/item/clothing/shoes/jackboots/fast
+	back = /obj/item/storage/backpack/messenger/sec
+	belt = /obj/item/storage/belt/security/full
+	suit_store = /obj/item/gun/ballistic/automatic/pistol/m1911
+	l_pocket = /obj/item/reagent_containers/hypospray/medipen/atropine
+	r_pocket = /obj/item/ammo_box/magazine/m45
+	l_hand = /obj/item/modular_computer/pda/security
+	accessory = /obj/item/clothing/accessory/armband
+	backpack_contents = list()
+
 /datum/outfit/job/workshop_gemogee_job_1
 	parent_type = /datum/outfit/job/captain
 	name = "Gemogee-Class Runner — Captain"
