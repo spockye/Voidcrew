@@ -322,6 +322,12 @@
 	dir = 1
 	},
 /obj/structure/cable,
+/obj/item/storage/toolbox/electrical{
+	pixel_y = -1
+	},
+/obj/item/multitool{
+	pixel_x = 11
+	},
 /turf/open/floor/iron/smooth_large,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "esT" = (
@@ -923,12 +929,12 @@
 /obj/effect/turf_decal/trimline/neutral/warning{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
+/obj/structure/fans/tiny,
 /obj/machinery/door/poddoor{
-	dir = 4;
-	id = "gemogee_hangar"
+	id = "gemogee_cargo";
+	name = "Cargo Bay Blast Door"
 	},
-/obj/structure/fans/tiny,
-/obj/structure/fans/tiny,
 /turf/open/floor/pod/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)
 "ojX" = (
@@ -1181,6 +1187,7 @@
 	pixel_x = 3;
 	pixel_y = -4
 	},
+/obj/item/stack/sheet/iron/fifty,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "tdV" = (
@@ -1371,14 +1378,14 @@
 /obj/effect/turf_decal/trimline/neutral/warning{
 	dir = 4
 	},
-/obj/machinery/door/poddoor{
-	dir = 4;
-	id = "gemogee_hangar"
-	},
 /obj/structure/fans/tiny,
 /obj/structure/fans/tiny,
 /obj/structure/extinguisher_cabinet/directional/north{
 	pixel_x = -3
+	},
+/obj/machinery/door/poddoor{
+	id = "gemogee_cargo";
+	name = "Cargo Bay Blast Door"
 	},
 /turf/open/floor/pod/dark,
 /area/shuttle/voidcrew/gemogee/main_bay)

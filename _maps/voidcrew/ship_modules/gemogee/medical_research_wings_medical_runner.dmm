@@ -106,10 +106,10 @@
 /obj/effect/turf_decal/trimline/purple/filled/warning{
 	dir = 9
 	},
-/obj/machinery/rnd/production/circuit_imprinter/department/science,
 /obj/structure/railing{
 	dir = 8
 	},
+/obj/machinery/rnd/production/circuit_imprinter,
 /turf/open/floor/iron/white/textured,
 /area/template_noop)
 "ige" = (
@@ -327,7 +327,7 @@
 /obj/effect/turf_decal/trimline/purple/filled/warning{
 	dir = 1
 	},
-/obj/machinery/rnd/production/protolathe/department/science,
+/obj/machinery/rnd/production/protolathe,
 /turf/open/floor/iron/white/textured,
 /area/template_noop)
 "woU" = (

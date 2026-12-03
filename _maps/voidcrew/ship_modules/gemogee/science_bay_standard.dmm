@@ -30,13 +30,13 @@
 /turf/template_noop,
 /area/template_noop)
 "dFr" = (
-/obj/machinery/rnd/production/protolathe/department/science,
 /obj/machinery/airalarm/directional/east,
+/obj/machinery/rnd/production/protolathe,
 /turf/open/floor/iron/dark/small,
 /area/template_noop)
 "dGD" = (
-/obj/machinery/rnd/production/circuit_imprinter/department/science,
 /obj/effect/turf_decal/siding/purple,
+/obj/machinery/rnd/production/circuit_imprinter,
 /turf/open/floor/iron/dark/small,
 /area/template_noop)
 "hpQ" = (
@@ -56,6 +56,16 @@
 	dir = 10
 	},
 /turf/open/floor/iron/dark/small,
+/area/template_noop)
+"kXD" = (
+/obj/structure/rack,
+/obj/item/storage/box/stockparts/basic,
+/obj/item/stock_parts/servo/pico{
+	pixel_y = -5;
+	pixel_x = -5
+	},
+/obj/item/stock_parts/matter_bin/adv,
+/turf/template_noop,
 /area/template_noop)
 "nqV" = (
 /obj/effect/turf_decal/siding/purple,
@@ -88,35 +98,39 @@
 /obj/effect/turf_decal/siding/purple{
 	dir = 9
 	},
-/obj/structure/closet/crate/freezer,
-/obj/item/storage/box/monkeycubes{
-	pixel_y = -3;
-	pixel_x = -3
+/turf/open/floor/iron/dark/small,
+/area/template_noop)
+"rmK" = (
+/obj/machinery/computer/dna_console{
+	dir = 1
 	},
+/turf/open/floor/iron/dark/small,
+/area/template_noop)
+"scV" = (
+/obj/effect/turf_decal/siding/purple{
+	dir = 1
+	},
+/obj/structure/table/reinforced/rglass,
+/obj/item/flesh_shears{
+	pixel_y = 2
+	},
+/obj/item/sequence_scanner,
+/turf/open/floor/iron/dark/small,
+/area/template_noop)
+"skM" = (
+/obj/structure/closet/crate/freezer,
 /obj/item/storage/pill_bottle/mutadone{
 	pixel_x = 8;
 	pixel_y = -4
+	},
+/obj/item/storage/box/monkeycubes{
+	pixel_y = -3;
+	pixel_x = -3
 	},
 /obj/item/clothing/gloves/latex{
 	pixel_x = 1;
 	pixel_y = -8
 	},
-/turf/open/floor/iron/dark/small,
-/area/template_noop)
-"rmK" = (
-/obj/machinery/dna_scannernew,
-/turf/open/floor/iron/dark/small,
-/area/template_noop)
-"scV" = (
-/obj/machinery/computer/dna_console{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/purple{
-	dir = 1
-	},
-/turf/open/floor/iron/dark/small,
-/area/template_noop)
-"skM" = (
 /turf/open/floor/pod/dark,
 /area/template_noop)
 "sVD" = (
@@ -125,14 +139,15 @@
 	},
 /turf/open/floor/iron/dark/small,
 /area/template_noop)
+"tlg" = (
+/obj/machinery/suit_storage_unit/rd,
+/turf/template_noop,
+/area/template_noop)
 "ttl" = (
-/obj/structure/table/reinforced/rglass,
 /obj/effect/turf_decal/siding/purple{
 	dir = 8
 	},
-/obj/item/flesh_shears{
-	pixel_y = 2
-	},
+/obj/machinery/dna_scannernew,
 /turf/open/floor/iron/dark/small,
 /area/template_noop)
 
@@ -149,7 +164,7 @@ dEX
 bJM
 hRp
 hpQ
-hpQ
+kXD
 hpQ
 skM
 ayG
@@ -167,7 +182,7 @@ hpQ
 pQp
 kJQ
 hpQ
-hpQ
+tlg
 hpQ
 qNO
 ttl

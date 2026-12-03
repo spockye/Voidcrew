@@ -249,6 +249,8 @@
 	dir = 8
 	},
 /obj/machinery/light/small/directional/east,
+/obj/machinery/power/terminal,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 "dKa" = (
@@ -1605,6 +1607,7 @@
 	pixel_x = 3;
 	pixel_y = -4
 	},
+/obj/item/stack/sheet/iron/fifty,
 /turf/open/floor/iron/smooth,
 /area/shuttle/voidcrew/gemogee/engine_bays)
 
