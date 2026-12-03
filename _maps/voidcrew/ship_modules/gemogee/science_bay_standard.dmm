@@ -1,4 +1,8 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"amx" = (
+/obj/machinery/autolathe,
+/turf/template_noop,
+/area/template_noop)
 "ayG" = (
 /obj/structure/closet/crate/medical,
 /obj/item/defibrillator/loaded,
@@ -173,7 +177,7 @@ ayG
 hpQ
 hpQ
 hpQ
-hpQ
+amx
 hpQ
 hpQ
 hpQ

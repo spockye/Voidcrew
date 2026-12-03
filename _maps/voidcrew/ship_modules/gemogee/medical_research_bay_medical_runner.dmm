@@ -1,4 +1,8 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"bmA" = (
+/obj/machinery/autolathe,
+/turf/template_noop,
+/area/template_noop)
 "bHM" = (
 /obj/effect/turf_decal/trimline/red/line{
 	dir = 8
@@ -225,7 +229,7 @@ iFH
 hKk
 bHM
 rax
-rax
+bmA
 rax
 bHM
 ink

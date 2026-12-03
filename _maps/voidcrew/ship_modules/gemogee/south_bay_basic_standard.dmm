@@ -121,25 +121,6 @@
 	pixel_x = -5;
 	pixel_y = 2
 	},
-/obj/item/shrapnel/bullet{
-	pixel_x = 11;
-	pixel_y = 5
-	},
-/obj/item/shrapnel/bullet{
-	pixel_x = 7;
-	pixel_y = 3
-	},
-/obj/item/shrapnel/bullet{
-	pixel_x = 8
-	},
-/obj/item/shrapnel/bullet{
-	pixel_x = 2;
-	pixel_y = 2
-	},
-/obj/item/shrapnel/bullet{
-	pixel_x = 8;
-	pixel_y = 8
-	},
 /obj/effect/turf_decal/trimline/neutral/line{
 	dir = 1
 	},
@@ -166,7 +147,9 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/obj/structure/guncase,
+/obj/structure/guncase{
+	anchored = 1
+	},
 /obj/item/gun/energy/disabler/smg{
 	pixel_y = 7
 	},

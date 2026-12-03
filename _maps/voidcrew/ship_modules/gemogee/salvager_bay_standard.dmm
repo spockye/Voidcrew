@@ -37,7 +37,7 @@
 /area/template_noop)
 "kKz" = (
 /obj/machinery/light/floor,
-/obj/structure/ore_box,
+/obj/machinery/autolathe,
 /turf/open/floor/iron/smooth_large,
 /area/template_noop)
 "kWc" = (

@@ -11,7 +11,7 @@
 	ears = /obj/item/radio/headset/headset_sec/alt
 	neck = /obj/item/clothing/neck/tie/red
 	gloves = /obj/item/clothing/gloves/color/black/security/blu
-	shoes = /obj/item/clothing/shoes/jackboots/fast
+	shoes = /obj/item/clothing/shoes/jackboots
 	back = /obj/item/storage/backpack/messenger/sec
 	belt = /obj/item/storage/belt/security/full
 	suit_store = /obj/item/gun/ballistic/automatic/pistol/m1911
@@ -31,7 +31,7 @@
 	ears = /obj/item/radio/headset/headset_sec/alt
 	neck = /obj/item/clothing/neck/tie/red
 	gloves = /obj/item/clothing/gloves/color/black/security/blu
-	shoes = /obj/item/clothing/shoes/jackboots/fast
+	shoes = /obj/item/clothing/shoes/jackboots
 	back = /obj/item/storage/backpack/messenger/sec
 	belt = /obj/item/storage/belt/security/full
 	suit_store = /obj/item/gun/ballistic/automatic/pistol/m1911
@@ -52,7 +52,7 @@
 	ears = /obj/item/radio/headset/headset_sec/alt
 	neck = /obj/item/clothing/neck/tie/red
 	gloves = /obj/item/clothing/gloves/color/black/security/blu
-	shoes = /obj/item/clothing/shoes/jackboots/fast
+	shoes = /obj/item/clothing/shoes/jackboots
 	back = /obj/item/storage/backpack/messenger/sec
 	belt = /obj/item/storage/belt/security/full
 	suit_store = /obj/item/gun/ballistic/automatic/pistol/m1911
@@ -72,7 +72,7 @@
 	ears = /obj/item/radio/headset/headset_sec/alt
 	neck = /obj/item/clothing/neck/tie/red
 	gloves = /obj/item/clothing/gloves/color/black/security/blu
-	shoes = /obj/item/clothing/shoes/jackboots/fast
+	shoes = /obj/item/clothing/shoes/jackboots
 	back = /obj/item/storage/backpack/messenger/sec
 	belt = /obj/item/storage/belt/security/full
 	suit_store = /obj/item/gun/ballistic/automatic/pistol/m1911

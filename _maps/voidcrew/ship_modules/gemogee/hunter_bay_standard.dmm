@@ -7,7 +7,9 @@
 /obj/item/gun/energy/disabler{
 	pixel_y = -5
 	},
-/obj/structure/guncase,
+/obj/structure/guncase{
+	anchored = 1
+	},
 /obj/effect/turf_decal/bot_white,
 /turf/open/floor/pod/dark,
 /area/template_noop)

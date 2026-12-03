@@ -327,7 +327,7 @@
             "mask": "/obj/item/clothing/mask/gas/sechailer",
             "neck": "/obj/item/clothing/neck/tie/red",
             "r_pocket": "/obj/item/ammo_box/magazine/m45",
-            "shoes": "/obj/item/clothing/shoes/jackboots/fast",
+            "shoes": "/obj/item/clothing/shoes/jackboots",
             "suit": "/obj/item/clothing/suit/armor/bulletproof",
             "suit_store": "/obj/item/gun/ballistic/automatic/pistol/m1911",
             "uniform": "/obj/item/clothing/under/syndicate/combat"
@@ -361,7 +361,7 @@
             "mask": "/obj/item/clothing/mask/gas/sechailer",
             "neck": "/obj/item/clothing/neck/tie/red",
             "r_pocket": "/obj/item/ammo_box/magazine/m45",
-            "shoes": "/obj/item/clothing/shoes/jackboots/fast",
+            "shoes": "/obj/item/clothing/shoes/jackboots",
             "suit": "/obj/item/clothing/suit/armor/bulletproof",
             "suit_store": "/obj/item/gun/ballistic/automatic/pistol/m1911",
             "uniform": "/obj/item/clothing/under/syndicate/combat"
