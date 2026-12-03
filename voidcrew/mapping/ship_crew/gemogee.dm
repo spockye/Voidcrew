@@ -318,7 +318,7 @@
 /datum/outfit/job/workshop_gemogee_job_6
 	parent_type = /datum/outfit/job/assistant
 	name = "Gemogee-Class Runner — Crew"
-	uniform = /obj/item/clothing/under/chameleon
+	uniform = /obj/item/clothing/under/color/black
 	suit = /obj/item/clothing/suit/armor/vest/alt
 	head = /obj/item/clothing/head/beret/sec/navyofficer
 	mask = /obj/item/clothing/mask/russian_balaclava
@@ -331,7 +331,7 @@
 
 /datum/outfit/job/workshop_gemogee_job_6/pre_equip(mob/living/carbon/human/H, visuals_only = FALSE)
 	. = ..()
-	uniform = /obj/item/clothing/under/chameleon
+	uniform = /obj/item/clothing/under/color/black
 	suit = /obj/item/clothing/suit/armor/vest/alt
 	head = /obj/item/clothing/head/beret/sec/navyofficer
 	mask = /obj/item/clothing/mask/russian_balaclava
